@@ -1,7 +1,511 @@
 {
-  "generatedAt": "2026-12-19T20:58:20.465Z",
+  "generatedAt": "2026-12-20T04:02:30.090Z",
   "demo": false,
   "stories": [
+    {
+      "id": "fe3b1b8ef919",
+      "topic": "sports",
+      "title": "Tata Steel World 25K marathon: Geay, Alemayehu win titles; Loodhi, Dhyani lead Indian challenge",
+      "snippet": "Olympian Ankita Dhyani was the standout performer among the Indian women, finishing 10th overall and first among Indian women in 1:26:49 on her debut appearance",
+      "url": "https://www.thehindu.com/sport/athletics/tata-steel-world-25k-marathon-on-december-20-2026/article71837414.ece",
+      "sourceId": "thehindu-sport",
+      "publisher": "The Hindu",
+      "country": "IN",
+      "published": "2026-12-20T03:58:19.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "fe3b1b8ef919"
+    },
+    {
+      "id": "50d00eca1166",
+      "topic": "entertainment",
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "snippet": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+      "sourceId": "bbc-entertainment",
+      "publisher": "BBC News",
+      "country": "GB",
+      "published": "2026-12-20T03:56:01.000Z",
+      "firstSeen": "2026-12-19T11:38:20.912Z",
+      "singleSource": true,
+      "clusterId": "50d00eca1166"
+    },
+    {
+      "id": "b084db317d92",
+      "topic": "sports",
+      "title": "Australia v New Zealand: second men’s Test, day four – live",
+      "snippet": "Updates as the trans-Tasman series continues at Adelaide Oval Sign up for The Spin newsletter | Get in touch with an email 13th over: New Zealand 36-1 (Conway 14, Nicholls 5) Neser is up again for the appeal! Hits…",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates",
+      "sourceId": "guardian-sport",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-20T03:48:31.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "b084db317d92"
+    },
+    {
+      "id": "e3ba70894a9e",
+      "topic": "sports",
+      "title": "Devin Haney v Liam Paro: WBO/IBF welterweight title unification fight – live",
+      "snippet": "Haney and Paro meet to unify 147lb title belts Vada dispute overshadows buildup in San Francisco Reach out to Bryan on Bluesky or by email Liam Paro has a three-word message for anyone writing him off tonight. “Wait…",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates",
+      "sourceId": "guardian-sport",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-20T03:39:03.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "e3ba70894a9e"
+    },
+    {
+      "id": "ccacc5b5b437",
+      "topic": "sports",
+      "title": "Sports in Review: Collection of important sporting events in 2026",
+      "snippet": "From football to cricket, Asian Games to Commonwealth, records beaten, shocking upsets, and history created, here we look at some of the important sporting milestones to look back as 2026 draws to an end.",
+      "url": "https://www.thehindu.com/photos/sports-in-review-collection-of-important-sporting-events-in-2026/article71731005.ece",
+      "sourceId": "thehindu-sport",
+      "publisher": "The Hindu",
+      "country": "IN",
+      "published": "2026-12-20T03:37:22.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "ccacc5b5b437"
+    },
+    {
+      "id": "e41d734fbe1e",
+      "topic": "technology",
+      "title": "SpaceX aims again for double catch on Starship rocket launch",
+      "snippet": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
+      "url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+      "sourceId": "thehindu-scitech",
+      "publisher": "The Hindu",
+      "country": "IN",
+      "published": "2026-12-20T03:33:22.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "e41d734fbe1e"
+    },
+    {
+      "id": "73da9603ed33",
+      "topic": "geopolitics",
+      "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+      "snippet": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot.",
+      "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+      "sourceId": "dw-all",
+      "publisher": "Deutsche Welle",
+      "country": "DE",
+      "published": "2026-12-20T03:30:00.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "de474ed404f4"
+    },
+    {
+      "id": "96820d1c7230",
+      "topic": "geopolitics",
+      "title": "Heavy police presence squeeze France pre-Christmas protests",
+      "snippet": "While the day was “extremely complicated” with violent acts recorded in major cities, the security measures “worked perfectly,” said Interior Minister Laurent Nuñez",
+      "url": "https://www.thehindu.com/news/international/heavy-police-presence-squeeze-france-pre-christmas-protests/article71837394.ece",
+      "sourceId": "thehindu-international",
+      "publisher": "The Hindu",
+      "country": "IN",
+      "published": "2026-12-20T03:22:37.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "91a106bd0a4b"
+    },
+    {
+      "id": "cce8a56b30b0",
+      "topic": "geopolitics",
+      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "snippet": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas…",
+      "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+      "sourceId": "guardian-world",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-20T03:19:54.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "cce8a56b30b0"
+    },
+    {
+      "id": "2766c8d9b64b",
+      "topic": "geopolitics",
+      "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+      "snippet": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters",
+      "sourceId": "aljazeera-news",
+      "publisher": "Al Jazeera",
+      "country": "QA",
+      "published": "2026-12-20T03:14:20.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "2766c8d9b64b"
+    },
+    {
+      "id": "ce86e9eb33ee",
+      "topic": "geopolitics",
+      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "snippet": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit…",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "sourceId": "guardian-world",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-20T03:07:36.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "ce86e9eb33ee"
+    },
+    {
+      "id": "39a52b034af8",
+      "topic": "sports",
+      "title": "Milwaukee Bucks fined $15m and stripped of two first-round picks for NBA salary cap breach",
+      "snippet": "NBA to void Gary Trent Jr’s $64m contract after season Bucks general manager Jon Horst banned until August Klutch Sports fined $750,000 over prohibited agreement The Milwaukee Bucks were fined $15m and will forfeit two…",
+      "url": "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch",
+      "sourceId": "guardian-sport",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-20T02:39:37.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "39a52b034af8"
+    },
+    {
+      "id": "282956d09208",
+      "topic": "geopolitics",
+      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "snippet": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and…",
+      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "sourceId": "guardian-world",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-20T02:27:23.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "282956d09208"
+    },
+    {
+      "id": "502d62eb59e8",
+      "topic": "geopolitics",
+      "title": "Thousands join Israel’s biggest protest yet against new government",
+      "snippet": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+      "sourceId": "aljazeera-news",
+      "publisher": "Al Jazeera",
+      "country": "QA",
+      "published": "2026-12-20T02:13:56.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "de474ed404f4"
+    },
+    {
+      "id": "d8b0a3b2d590",
+      "topic": "geopolitics",
+      "title": "Cuban President vows ‘hell on Earth’ if attacked, after Trump comments",
+      "snippet": "Miguel Diaz-Canel’s comments came amid speculation that the United States could take military action in Cuba, potentially by the end of the year",
+      "url": "https://www.thehindu.com/news/international/cuban-president-vows-hell-on-earth-if-attacked-after-trump-comments/article71837338.ece",
+      "sourceId": "thehindu-international",
+      "publisher": "The Hindu",
+      "country": "IN",
+      "published": "2026-12-20T01:38:59.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "d8b0a3b2d590"
+    },
+    {
+      "id": "de474ed404f4",
+      "topic": "geopolitics",
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "snippet": "Benjamin Netanyahu has accused Mr. Eisenkot, a former military chief, of aligning with ‘terror supporters’",
+      "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
+      "sourceId": "thehindu-international",
+      "publisher": "The Hindu",
+      "country": "IN",
+      "published": "2026-12-20T01:31:29.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "de474ed404f4"
+    },
+    {
+      "id": "87b3a01ca8bc",
+      "topic": "geopolitics",
+      "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+      "snippet": "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17",
+      "url": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece",
+      "sourceId": "thehindu-international",
+      "publisher": "The Hindu",
+      "country": "IN",
+      "published": "2026-12-20T01:19:25.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "87b3a01ca8bc"
+    },
+    {
+      "id": "be587c8106d8",
+      "topic": "geopolitics",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "snippet": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o",
+      "sourceId": "bbc-world",
+      "publisher": "BBC News",
+      "country": "GB",
+      "published": "2026-12-20T01:15:27.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "be587c8106d8"
+    },
+    {
+      "id": "ac0e4ff5f6d4",
+      "topic": "geopolitics",
+      "title": "Jordan to execute three men for deadly church attack, state media say",
+      "snippet": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
+      "sourceId": "aljazeera-news",
+      "publisher": "Al Jazeera",
+      "country": "QA",
+      "published": "2026-12-20T00:54:42.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "ac0e4ff5f6d4"
+    },
+    {
+      "id": "1ee2288cf9f8",
+      "topic": "geopolitics",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "snippet": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro",
+      "sourceId": "bbc-world",
+      "publisher": "BBC News",
+      "country": "GB",
+      "published": "2026-12-20T00:49:44.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "1ee2288cf9f8"
+    },
+    {
+      "id": "62cf7577e17f",
+      "topic": "sports",
+      "title": "Molly Picklum wins back-to-back world surfing titles as Medina claims his fourth",
+      "snippet": "Picklum defeated world No 2 Carissa Moore to defend her crown Medina overcame Aussie Ethan Ewing to secure his fourth title Australia’s Molly Picklum claimed back-to-back surfing world titles as she beat Hawaii’s…",
+      "url": "https://www.theguardian.com/sport/2026/dec/20/molly-picklum-wins-back-to-back-world-surfing-titles-as-medina-claims-his-fourth",
+      "sourceId": "guardian-sport",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-20T00:41:13.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "62cf7577e17f"
+    },
+    {
+      "id": "d4790e1f4aca",
+      "topic": "technology",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "snippet": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "sourceId": "bbc-technology",
+      "publisher": "BBC News",
+      "country": "GB",
+      "published": "2026-12-20T00:40:33.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "d4790e1f4aca"
+    },
+    {
+      "id": "305e5975f5f8",
+      "topic": "economics",
+      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+      "snippet": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+      "sourceId": "npr-business",
+      "publisher": "NPR",
+      "country": "US",
+      "published": "2026-12-20T00:38:41.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "305e5975f5f8"
+    },
+    {
+      "id": "c321bbb59a1a",
+      "topic": "geopolitics",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "snippet": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs…",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "sourceId": "guardian-world",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-20T00:29:45.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "c321bbb59a1a"
+    },
+    {
+      "id": "63b2aec31f81",
+      "topic": "geopolitics",
+      "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+      "snippet": "The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein.",
+      "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+      "sourceId": "dw-all",
+      "publisher": "Deutsche Welle",
+      "country": "DE",
+      "published": "2026-12-20T00:26:00.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "4e20c51d473a"
+    },
+    {
+      "id": "444e931fb532",
+      "topic": "sports",
+      "title": "India's Kumar extends Asia record as Aspinall shines",
+      "snippet": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o",
+      "sourceId": "bbc-sport",
+      "publisher": "BBC Sport",
+      "country": "GB",
+      "published": "2026-12-20T00:22:01.000Z",
+      "firstSeen": "2026-12-19T20:58:20.465Z",
+      "singleSource": true,
+      "clusterId": "444e931fb532"
+    },
+    {
+      "id": "00ea812ca741",
+      "topic": "sports",
+      "title": "Calvert-Lewin hitting his peak and getting better - Dublin",
+      "snippet": "Match of the Day pundit Dion Dublin believes Dominic Calvert-Lewin is reaching the prime of his career, after the English striker scored twice in Leeds United's 3-0 win over Fulham in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6vg2gynvjvzo",
+      "sourceId": "bbc-sport",
+      "publisher": "BBC Sport",
+      "country": "GB",
+      "published": "2026-12-20T00:15:33.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "00ea812ca741"
+    },
+    {
+      "id": "b0804bc2f048",
+      "topic": "sports",
+      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+      "snippet": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno",
+      "sourceId": "bbc-sport",
+      "publisher": "BBC Sport",
+      "country": "GB",
+      "published": "2026-12-20T00:01:47.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "b0804bc2f048"
+    },
+    {
+      "id": "c7f2aa284d9b",
+      "topic": "sports",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "snippet": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o",
+      "sourceId": "bbc-sport",
+      "publisher": "BBC Sport",
+      "country": "GB",
+      "published": "2026-12-20T00:01:36.000Z",
+      "firstSeen": "2026-12-19T20:58:20.465Z",
+      "singleSource": true,
+      "clusterId": "c7f2aa284d9b"
+    },
+    {
+      "id": "4b9de3d503c6",
+      "topic": "sports",
+      "title": "Could Valdimarsson have saved Barnes' free-kick?",
+      "snippet": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o",
+      "sourceId": "bbc-sport",
+      "publisher": "BBC Sport",
+      "country": "GB",
+      "published": "2026-12-20T00:01:33.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "4b9de3d503c6"
+    },
+    {
+      "id": "5db2796ae673",
+      "topic": "geopolitics",
+      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "snippet": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+      "sourceId": "aljazeera-news",
+      "publisher": "Al Jazeera",
+      "country": "QA",
+      "published": "2026-12-20T00:00:26.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "5db2796ae673"
+    },
+    {
+      "id": "0321607c8a37",
+      "topic": "sports",
+      "title": "Spurs crying out for a goalscorer - and a penalty",
+      "snippet": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o",
+      "sourceId": "bbc-sport",
+      "publisher": "BBC Sport",
+      "country": "GB",
+      "published": "2026-12-19T23:57:30.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "0321607c8a37"
+    },
+    {
+      "id": "849de37fa61d",
+      "topic": "geopolitics",
+      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+      "snippet": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces",
+      "sourceId": "aljazeera-news",
+      "publisher": "Al Jazeera",
+      "country": "QA",
+      "published": "2026-12-19T23:46:30.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "a1cecd601a25"
+    },
+    {
+      "id": "a55e2d0f6cac",
+      "topic": "sports",
+      "title": "Nathan Aspinall fights back to beat Jimmy van Schie at PDC World Darts",
+      "snippet": "Two-time semi-finalist loses first set but bounces back De Decker knocked out; Noppert edges past Hall Nathan Aspinall came from behind to reach the second round of the World Darts Championship after beating Jimmy van…",
+      "url": "https://www.theguardian.com/sport/2026/dec/19/nathan-aspinall-jimmy-van-schie-pdc-world-darts",
+      "sourceId": "guardian-sport",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-19T23:44:55.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "a55e2d0f6cac"
+    },
+    {
+      "id": "08e45f22c36a",
+      "topic": "geopolitics",
+      "title": "Iran claims the US is arming dissidents. Is it true?",
+      "snippet": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true",
+      "sourceId": "aljazeera-news",
+      "publisher": "Al Jazeera",
+      "country": "QA",
+      "published": "2026-12-19T23:44:32.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "08e45f22c36a"
+    },
+    {
+      "id": "befb144b51d4",
+      "topic": "geopolitics",
+      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "snippet": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the…",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "sourceId": "guardian-world",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-19T23:43:01.000Z",
+      "firstSeen": "2026-12-19T20:58:20.465Z",
+      "singleSource": true,
+      "clusterId": "befb144b51d4"
+    },
     {
       "id": "e85311ba99b3",
       "topic": "sports",
@@ -11,10 +515,346 @@
       "sourceId": "bbc-sport",
       "publisher": "BBC Sport",
       "country": "GB",
-      "published": "2026-12-19T20:56:08.000Z",
+      "published": "2026-12-19T23:41:21.000Z",
       "firstSeen": "2026-12-17T21:52:41.519Z",
       "singleSource": true,
       "clusterId": "e85311ba99b3"
+    },
+    {
+      "id": "df58d79ddb23",
+      "topic": "sports",
+      "title": "Harmanpreet’s purple patch continues as India crush South Africa, seal series",
+      "snippet": "The victory was set up by medium pacer Sayali Satghare, who claimed 4/43, including three wickets inside the powerplay, as South Africa lost their top order cheaply",
+      "url": "https://www.thehindu.com/sport/cricket/india-south-africa-womens-one-day-cricket-match-december-19-2026/article71835166.ece",
+      "sourceId": "thehindu-sport",
+      "publisher": "The Hindu",
+      "country": "IN",
+      "published": "2026-12-19T23:40:27.000Z",
+      "firstSeen": "2026-12-19T16:40:18.113Z",
+      "singleSource": true,
+      "clusterId": "df58d79ddb23"
+    },
+    {
+      "id": "f15d15366985",
+      "topic": "sports",
+      "title": "Cacace beats Ball and calls out Foster for unified bout",
+      "snippet": "Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast.",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o",
+      "sourceId": "bbc-sport",
+      "publisher": "BBC Sport",
+      "country": "GB",
+      "published": "2026-12-19T23:39:27.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "f15d15366985"
+    },
+    {
+      "id": "6f208f84c3bb",
+      "topic": "geopolitics",
+      "title": "King Charles to give Christmas message from Highgrove home for first time",
+      "snippet": "Annual broadcast will give viewers glimpses of Gloucestershire property interior, which is not open to the public The king’s Christmas message has been recorded at his Highgrove home for the first time. KIng Charles…",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
+      "sourceId": "guardian-world",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-19T23:16:17.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "6f208f84c3bb"
+    },
+    {
+      "id": "ab12ba852f32",
+      "topic": "geopolitics",
+      "title": "UN set for caretaker leader: Here’s what we know",
+      "snippet": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know",
+      "sourceId": "aljazeera-news",
+      "publisher": "Al Jazeera",
+      "country": "QA",
+      "published": "2026-12-19T23:11:19.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "ab12ba852f32"
+    },
+    {
+      "id": "f3ebdae91bc0",
+      "topic": "technology",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "snippet": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+      "sourceId": "bbc-technology",
+      "publisher": "BBC News",
+      "country": "GB",
+      "published": "2026-12-19T23:05:29.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "f3ebdae91bc0"
+    },
+    {
+      "id": "27780a69ae58",
+      "topic": "sports",
+      "title": "Why Spurs should have been given a penalty in Liverpool loss",
+      "snippet": "",
+      "url": "https://www.bbc.co.uk/programmes/p0pv6rqq",
+      "sourceId": "bbc-sport",
+      "publisher": "BBC Sport",
+      "country": "GB",
+      "published": "2026-12-19T22:58:57.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "27780a69ae58"
+    },
+    {
+      "id": "0f93763f8838",
+      "topic": "sports",
+      "title": "Watkins attracting Premier League interest - Sunday's gossip",
+      "snippet": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o",
+      "sourceId": "bbc-sport",
+      "publisher": "BBC Sport",
+      "country": "GB",
+      "published": "2026-12-19T22:50:08.000Z",
+      "firstSeen": "2026-12-19T20:58:20.465Z",
+      "singleSource": true,
+      "clusterId": "0f93763f8838"
+    },
+    {
+      "id": "344cb1242995",
+      "topic": "geopolitics",
+      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "snippet": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+      "sourceId": "guardian-world",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-19T22:47:05.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "4eab5a851ddb"
+    },
+    {
+      "id": "2efc3c3dbd80",
+      "topic": "geopolitics",
+      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+      "snippet": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by…",
+      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+      "sourceId": "guardian-world",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-19T22:46:48.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "2efc3c3dbd80"
+    },
+    {
+      "id": "0ca611ff4447",
+      "topic": "sports",
+      "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
+      "snippet": "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o",
+      "sourceId": "bbc-sport",
+      "publisher": "BBC Sport",
+      "country": "GB",
+      "published": "2026-12-19T22:44:58.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "0ca611ff4447"
+    },
+    {
+      "id": "7c7d0f95031d",
+      "topic": "geopolitics",
+      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "snippet": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+      "sourceId": "guardian-world",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-19T22:38:37.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "7c7d0f95031d"
+    },
+    {
+      "id": "538fd096a04b",
+      "topic": "sports",
+      "title": "‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta",
+      "snippet": "Sunday against Manchester United will be exactly seven years since he arrived, but the Basque still has plenty left in the tank Over the past couple of years, Mikel Arteta has developed an early-morning habit to help…",
+      "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
+      "sourceId": "guardian-sport",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-19T22:30:48.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "538fd096a04b"
+    },
+    {
+      "id": "59525a08732b",
+      "topic": "sports",
+      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "snippet": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo",
+      "sourceId": "bbc-sport",
+      "publisher": "BBC Sport",
+      "country": "GB",
+      "published": "2026-12-19T22:30:48.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "59525a08732b"
+    },
+    {
+      "id": "400c5bc88330",
+      "topic": "geopolitics",
+      "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+      "snippet": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+      "sourceId": "npr-world",
+      "publisher": "NPR",
+      "country": "US",
+      "published": "2026-12-19T22:27:10.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "400c5bc88330"
+    },
+    {
+      "id": "99c9b198d63d",
+      "topic": "sports",
+      "title": "Edwards submits Bouafia and calls out Van Steenis",
+      "snippet": "Britain's Fabian Edwards sets his sights on PFL middleweight champion Costello van Steenis after a first-round submission win over Ilian Bouafia in Lyon.",
+      "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6y4j49mwzdeo",
+      "sourceId": "bbc-sport",
+      "publisher": "BBC Sport",
+      "country": "GB",
+      "published": "2026-12-19T22:10:23.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "99c9b198d63d"
+    },
+    {
+      "id": "13913b804375",
+      "topic": "geopolitics",
+      "title": "Three people survive strike on drug boat in Pacific, U.S. military says",
+      "snippet": "Confirmed ‌intelligence ⁠revealed the vessel’s active involvement in ⁠narco-trafficking, according to Southern Command.",
+      "url": "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece",
+      "sourceId": "thehindu-international",
+      "publisher": "The Hindu",
+      "country": "IN",
+      "published": "2026-12-19T22:10:09.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "4eab5a851ddb"
+    },
+    {
+      "id": "fadf996d06fb",
+      "topic": "sports",
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "snippet": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o",
+      "sourceId": "bbc-sport",
+      "publisher": "BBC Sport",
+      "country": "GB",
+      "published": "2026-12-19T21:58:13.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "fadf996d06fb"
+    },
+    {
+      "id": "aca43b4d4ded",
+      "topic": "entertainment",
+      "title": "Strictly Come Dancing crowns its latest winner",
+      "snippet": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo",
+      "sourceId": "bbc-entertainment",
+      "publisher": "BBC News",
+      "country": "GB",
+      "published": "2026-12-19T21:49:01.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "aca43b4d4ded"
+    },
+    {
+      "id": "8f89a7eb1f46",
+      "topic": "sports",
+      "title": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
+      "snippet": "Head coach confronts referee after the match Italian backs Solanke who missed two good chances Roberto De Zerbi claimed Tottenham were denied a clear penalty at Anfield where Cody Gakpo struck twice to send Liverpool…",
+      "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+      "sourceId": "guardian-sport",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-19T21:47:37.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "dae6e826a019"
+    },
+    {
+      "id": "cd4735b93542",
+      "topic": "geopolitics",
+      "title": "Chile suspends Anglo American copper mine after pollution spill",
+      "snippet": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
+      "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+      "sourceId": "dw-all",
+      "publisher": "Deutsche Welle",
+      "country": "DE",
+      "published": "2026-12-19T21:30:00.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "6ade15b25e95"
+    },
+    {
+      "id": "42e200c5949a",
+      "topic": "sports",
+      "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
+      "snippet": "Rotherham turn to McClaren after sacking Alex Bruce 65-year-old manager is club’s head of football Steve McClaren, the former England manager, is returning to the dugout on an interim basis, tasked with helping steer…",
+      "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
+      "sourceId": "guardian-sport",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-19T21:28:20.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "b751e67c6186"
+    },
+    {
+      "id": "6b90390b754c",
+      "topic": "sports",
+      "title": "WNBA star A’ja Wilson and NBA’s Bam Adebayo announce they are expecting first child",
+      "snippet": "Five-time WNBA MVP and Heat star due next year Star couple grew close at Tokyo Olympics in 2021 Wilson yet to announce plans for return to court A’ja Wilson is having a baby. The five-time WNBA MVP from the Las Vegas…",
+      "url": "https://www.theguardian.com/sport/2026/dec/19/aja-wilson-bam-adebayo-pregnancy-first-child-wnba-nba",
+      "sourceId": "guardian-sport",
+      "publisher": "The Guardian",
+      "country": "GB",
+      "published": "2026-12-19T21:13:15.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "6b90390b754c"
+    },
+    {
+      "id": "bb5e8362825b",
+      "topic": "geopolitics",
+      "title": "7 killed, over 80 injured in fresh clashes in Bangladesh amid Hasina’s planned return",
+      "snippet": "The developments come as Bangladesh faces growing political tensions over Hasina's possible return, with her banned party stepping up protests and the government tightening security across the country",
+      "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece",
+      "sourceId": "thehindu-international",
+      "publisher": "The Hindu",
+      "country": "IN",
+      "published": "2026-12-19T21:10:43.000Z",
+      "firstSeen": "2026-12-19T20:58:20.465Z",
+      "singleSource": true,
+      "clusterId": "a1cecd601a25"
+    },
+    {
+      "id": "4eab5a851ddb",
+      "topic": "geopolitics",
+      "title": "Three survivors rescued after US boat strike in Pacific",
+      "snippet": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific",
+      "sourceId": "aljazeera-news",
+      "publisher": "Al Jazeera",
+      "country": "QA",
+      "published": "2026-12-19T21:10:29.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "4eab5a851ddb"
     },
     {
       "id": "043a2d2f527b",
@@ -25,10 +865,38 @@
       "sourceId": "thehindu-sport",
       "publisher": "The Hindu",
       "country": "IN",
-      "published": "2026-12-19T20:50:11.000Z",
+      "published": "2026-12-19T20:58:37.000Z",
       "firstSeen": "2026-12-19T20:58:20.465Z",
       "singleSource": true,
       "clusterId": "043a2d2f527b"
+    },
+    {
+      "id": "1544333aa69c",
+      "topic": "sports",
+      "title": "Ackerman's aggressive ton leads South Africa to 160-2 after England sets up daunting target of 551",
+      "snippet": "South Africa had cut the target to 391 and reached 160-2 at stumps with captain Temba Bavuma not out on 16, but still the home team has plenty of work to do on a wicket that at times had showed variable bounce",
+      "url": "https://www.thehindu.com/sport/cricket/ackermans-aggressive-ton-leads-south-africa-to-160-2-after-england-sets-up-daunting-target-of-551/article71836344.ece",
+      "sourceId": "thehindu-sport",
+      "publisher": "The Hindu",
+      "country": "IN",
+      "published": "2026-12-19T20:58:35.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "1544333aa69c"
+    },
+    {
+      "id": "c1db699504bf",
+      "topic": "geopolitics",
+      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+      "snippet": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
+      "sourceId": "aljazeera-news",
+      "publisher": "Al Jazeera",
+      "country": "QA",
+      "published": "2026-12-19T20:56:48.000Z",
+      "firstSeen": "2026-12-20T04:02:30.090Z",
+      "singleSource": true,
+      "clusterId": "c1db699504bf"
     },
     {
       "id": "8029c8aea459",
@@ -57,20 +925,6 @@
       "firstSeen": "2026-12-19T20:58:20.465Z",
       "singleSource": true,
       "clusterId": "797b52210dab"
-    },
-    {
-      "id": "0f93763f8838",
-      "topic": "sports",
-      "title": "Watkins attracting Premier League interest - Sunday's gossip",
-      "snippet": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o",
-      "sourceId": "bbc-sport",
-      "publisher": "BBC Sport",
-      "country": "GB",
-      "published": "2026-12-19T20:47:37.000Z",
-      "firstSeen": "2026-12-19T20:58:20.465Z",
-      "singleSource": true,
-      "clusterId": "0f93763f8838"
     },
     {
       "id": "b4d39675d8d9",
@@ -117,7 +971,7 @@
     {
       "id": "b6d539caec91",
       "topic": "geopolitics",
-      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "snippet": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
       "sourceId": "bbc-world",
@@ -131,8 +985,8 @@
     {
       "id": "b751e67c6186",
       "topic": "sports",
-      "title": "Steve McClaren takes interim charge of Rotherham after Bruce sacking",
-      "snippet": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
+      "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
+      "snippet": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o",
       "sourceId": "bbc-sport",
       "publisher": "BBC Sport",
@@ -210,7 +1064,7 @@
       "published": "2026-12-19T20:18:49.000Z",
       "firstSeen": "2026-12-19T16:40:18.113Z",
       "singleSource": true,
-      "clusterId": "5b92a3e8db17"
+      "clusterId": "8ec5df35cd13"
     },
     {
       "id": "0a3f31381e10",
@@ -229,8 +1083,8 @@
     {
       "id": "24c2dc897e78",
       "topic": "sports",
-      "title": "European football: Afonso Moreira double sends Leverkusen top; Milan held by Como",
-      "snippet": "Leverkusen cruise to 4-1 win over 10-man Frankfurt Milan seven points adrift of Lazio heading into break Hosts Bayer Leverkusen eased past 10-man Eintracht Frankfurt 4-1 to go top of the Bundesliga after taking an…",
+      "title": "European football: Afonso Moreira double sends Leverkusen top; Juventus beat Roma",
+      "snippet": "Leverkusen cruise to 4-1 win over 10-man Frankfurt Roma suffer third successive Serie A defeat Hosts Bayer Leverkusen eased past 10-man Eintracht Frankfurt 4-1 to go top of the Bundesliga after taking an early lead…",
       "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
       "sourceId": "guardian-sport",
       "publisher": "The Guardian",
@@ -353,20 +1207,6 @@
       "clusterId": "25f56225043a"
     },
     {
-      "id": "df58d79ddb23",
-      "topic": "sports",
-      "title": "Harmanpreet’s purple patch continues as India crush South Africa, seal series",
-      "snippet": "India, who have taken a 1-0 lead after defeating the hosts by 80 runs in the opening game in Paarl, will be hoping to take an unassailable lead in the three-match series",
-      "url": "https://www.thehindu.com/sport/cricket/india-south-africa-womens-one-day-cricket-match-december-19-2026/article71835166.ece",
-      "sourceId": "thehindu-sport",
-      "publisher": "The Hindu",
-      "country": "IN",
-      "published": "2026-12-19T19:51:15.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "df58d79ddb23"
-    },
-    {
       "id": "4c5afdadc063",
       "topic": "sports",
       "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
@@ -440,7 +1280,7 @@
       "id": "91a106bd0a4b",
       "topic": "geopolitics",
       "title": "Police and courts crack down on France’s pre-Christmas protests",
-      "snippet": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters Saturday as authorities used a mass presence of…",
+      "snippet": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence…",
       "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
       "sourceId": "guardian-world",
       "publisher": "The Guardian",
@@ -507,20 +1347,6 @@
       "clusterId": "8249537042d9"
     },
     {
-      "id": "befb144b51d4",
-      "topic": "geopolitics",
-      "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
-      "snippet": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase Get our breaking news email , free app or daily…",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-      "sourceId": "guardian-world",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T19:00:45.000Z",
-      "firstSeen": "2026-12-19T20:58:20.465Z",
-      "singleSource": true,
-      "clusterId": "befb144b51d4"
-    },
-    {
       "id": "b637a16f1aad",
       "topic": "sports",
       "title": "India vs. Sri Lanka third ODI: Gill and Kohli deliver as Men in Blue clinch series with ease",
@@ -546,7 +1372,7 @@
       "published": "2026-12-19T18:57:00.000Z",
       "firstSeen": "2026-12-19T20:58:20.465Z",
       "singleSource": true,
-      "clusterId": "56282254a813"
+      "clusterId": "a1cecd601a25"
     },
     {
       "id": "565b3776b476",
@@ -563,20 +1389,6 @@
       "clusterId": "565b3776b476"
     },
     {
-      "id": "c7f2aa284d9b",
-      "topic": "sports",
-      "title": "Donnarumma slips up again to leave questions over Man City keeper",
-      "snippet": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o",
-      "sourceId": "bbc-sport",
-      "publisher": "BBC Sport",
-      "country": "GB",
-      "published": "2026-12-19T18:46:10.000Z",
-      "firstSeen": "2026-12-19T20:58:20.465Z",
-      "singleSource": true,
-      "clusterId": "c7f2aa284d9b"
-    },
-    {
       "id": "11f3b781b8fc",
       "topic": "geopolitics",
       "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
@@ -588,7 +1400,7 @@
       "published": "2026-12-19T18:44:00.000Z",
       "firstSeen": "2026-12-19T20:58:20.465Z",
       "singleSource": true,
-      "clusterId": "20eaacac3d15"
+      "clusterId": "11f3b781b8fc"
     },
     {
       "id": "dd4907e1e7e3",
@@ -602,7 +1414,7 @@
       "published": "2026-12-19T18:37:52.000Z",
       "firstSeen": "2026-12-19T20:58:20.465Z",
       "singleSource": true,
-      "clusterId": "bbecf1950c56"
+      "clusterId": "dd4907e1e7e3"
     },
     {
       "id": "03d952552f6a",
@@ -787,34 +1599,6 @@
       "clusterId": "b73a8c1001b9"
     },
     {
-      "id": "c52f267603aa",
-      "topic": "sports",
-      "title": "Jaissle's improving Newcastle are Premier League's best away team",
-      "snippet": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo",
-      "sourceId": "bbc-sport",
-      "publisher": "BBC Sport",
-      "country": "GB",
-      "published": "2026-12-19T17:35:14.000Z",
-      "firstSeen": "2026-12-19T20:58:20.465Z",
-      "singleSource": true,
-      "clusterId": "c52f267603aa"
-    },
-    {
-      "id": "5dfb8524401c",
-      "topic": "sports",
-      "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
-      "snippet": "As Christmas specials go, Leeds eventually played all the right notes, but not necessarily in the right order, as they secured victory despite a disjointed display. It was a confused performance as they struggled to…",
-      "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
-      "sourceId": "guardian-sport",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T17:34:56.000Z",
-      "firstSeen": "2026-12-19T20:58:20.465Z",
-      "singleSource": true,
-      "clusterId": "5dfb8524401c"
-    },
-    {
       "id": "107863f83488",
       "topic": "geopolitics",
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -829,32 +1613,18 @@
       "clusterId": "107863f83488"
     },
     {
-      "id": "5b92a3e8db17",
-      "topic": "sports",
-      "title": "Manchester City 2-1 Hull, Leeds 3-0 Fulham: Premier League, EFL and more – as it happened",
-      "snippet": "Erling Haaland scored twice to give Man City victory, while Leeds hit three late goals to continue their brilliant home form Rayan Cherki starts a Premier League game for the first time since City’s defeat at…",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
-      "sourceId": "guardian-sport",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T17:19:54.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "5b92a3e8db17"
-    },
-    {
-      "id": "36e6f9f1273f",
-      "topic": "sports",
-      "title": "National women’s boxing: Nikhat punches her way into the final",
-      "snippet": "",
-      "url": "https://www.thehindu.com/sport/nikhat-punches-her-way-into-the-final/article71835789.ece",
-      "sourceId": "thehindu-sport",
+      "id": "de97b1334925",
+      "topic": "technology",
+      "title": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
+      "snippet": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India",
+      "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
+      "sourceId": "thehindu-scitech",
       "publisher": "The Hindu",
       "country": "IN",
-      "published": "2026-12-19T17:17:38.000Z",
-      "firstSeen": "2026-12-19T20:58:20.465Z",
+      "published": "2026-12-19T17:16:38.000Z",
+      "firstSeen": "2026-12-19T11:38:20.912Z",
       "singleSource": true,
-      "clusterId": "36e6f9f1273f"
+      "clusterId": "de97b1334925"
     },
     {
       "id": "14944d1122cf",
@@ -885,60 +1655,18 @@
       "clusterId": "73e0cf836c63"
     },
     {
-      "id": "2df687e95810",
-      "topic": "sports",
-      "title": "Ford guides Sale to shock win at leaders Leicester",
-      "snippet": "George Ford kicks 16 points as Sale upset the form book to win 31-24 at Prem leaders Leicester.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o",
-      "sourceId": "bbc-sport",
-      "publisher": "BBC Sport",
-      "country": "GB",
-      "published": "2026-12-19T17:13:03.000Z",
-      "firstSeen": "2026-12-19T20:58:20.465Z",
-      "singleSource": true,
-      "clusterId": "2df687e95810"
-    },
-    {
-      "id": "5c655d217ccc",
-      "topic": "sports",
-      "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
-      "snippet": "Manchester City moved within three points of Arsenal ahead of the leaders hosting Manchester United on Sunday with a deserved – if hardly scintillating – victory against an insipid Hull. The Tigers arrived in buoyant…",
-      "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
-      "sourceId": "guardian-sport",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T17:07:16.000Z",
-      "firstSeen": "2026-12-19T20:58:20.465Z",
-      "singleSource": true,
-      "clusterId": "5c655d217ccc"
-    },
-    {
       "id": "0a5d666f9e61",
-      "topic": "geopolitics",
+      "topic": "technology",
       "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
       "snippet": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to…",
       "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-      "sourceId": "guardian-world",
+      "sourceId": "guardian-technology",
       "publisher": "The Guardian",
       "country": "GB",
       "published": "2026-12-19T17:00:41.000Z",
       "firstSeen": "2026-12-19T20:58:20.465Z",
       "singleSource": true,
       "clusterId": "0a5d666f9e61"
-    },
-    {
-      "id": "444e931fb532",
-      "topic": "sports",
-      "title": "Greaves last woman standing as Chisnall beats Ashton",
-      "snippet": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o",
-      "sourceId": "bbc-sport",
-      "publisher": "BBC Sport",
-      "country": "GB",
-      "published": "2026-12-19T16:55:25.000Z",
-      "firstSeen": "2026-12-19T20:58:20.465Z",
-      "singleSource": true,
-      "clusterId": "444e931fb532"
     },
     {
       "id": "96e954b502ad",
@@ -1053,20 +1781,6 @@
       "clusterId": "4cf6ad8a977c"
     },
     {
-      "id": "bb5e8362825b",
-      "topic": "geopolitics",
-      "title": "At least 5 killed, over 60 injured in fresh clashes in Bangladesh amid Hasina’s planned return",
-      "snippet": "The developments come as Bangladesh faces growing political tensions over Hasina's possible return, with her banned party stepping up protests and the government tightening security across the country",
-      "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece",
-      "sourceId": "thehindu-international",
-      "publisher": "The Hindu",
-      "country": "IN",
-      "published": "2026-12-19T16:44:07.000Z",
-      "firstSeen": "2026-12-19T20:58:20.465Z",
-      "singleSource": true,
-      "clusterId": "56282254a813"
-    },
-    {
       "id": "26c38fca0ef1",
       "topic": "geopolitics",
       "title": "US retailers pull sex-talking AI toys before Christmas",
@@ -1151,20 +1865,6 @@
       "clusterId": "6a0c6dca159c"
     },
     {
-      "id": "3cf284e00c8b",
-      "topic": "sports",
-      "title": "South Africa v England: first men’s cricket Test, day three – as it happened",
-      "snippet": "Joe Root hits his 42nd Test century before Marques Ackerman blitzes fastest ton at The Wanderers to keep South Africa hoping 26th over: England 104-3 (Root 22, Brook 9) Rabada beats Root, for the third time this…",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates",
-      "sourceId": "guardian-sport",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T16:09:16.000Z",
-      "firstSeen": "2026-12-19T11:38:20.912Z",
-      "singleSource": true,
-      "clusterId": "3cf284e00c8b"
-    },
-    {
       "id": "c0a022f6b6dd",
       "topic": "technology",
       "title": "Police in Ladakh arrest five over poaching Himalayan ibex; rifle, meat seized",
@@ -1179,76 +1879,6 @@
       "clusterId": "c0a022f6b6dd"
     },
     {
-      "id": "a7980788d8a9",
-      "topic": "geopolitics",
-      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
-      "snippet": "The killings ​were the deadliest incident for the UN Disengagement ⁠Observer Force in decades and prompted international pressure on Israel to halt its military operations in southern Syria and pull back from the…",
-      "url": "https://www.thehindu.com/news/international/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers/article71835827.ece",
-      "sourceId": "thehindu-international",
-      "publisher": "The Hindu",
-      "country": "IN",
-      "published": "2026-12-19T16:01:02.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "a7980788d8a9"
-    },
-    {
-      "id": "b4e566b4bf8d",
-      "topic": "geopolitics",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "snippet": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
-      "sourceId": "bbc-world",
-      "publisher": "BBC News",
-      "country": "GB",
-      "published": "2026-12-19T15:59:59.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "b4e566b4bf8d"
-    },
-    {
-      "id": "4d4879ce772c",
-      "topic": "geopolitics",
-      "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-      "snippet": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-      "sourceId": "guardian-world",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T15:55:16.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "4d4879ce772c"
-    },
-    {
-      "id": "61abb99d7dfd",
-      "topic": "sports",
-      "title": "Sir Alex-owned 25-1 shot Wade Out wins Ascot's Long Walk",
-      "snippet": "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot.",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o",
-      "sourceId": "bbc-sport",
-      "publisher": "BBC Sport",
-      "country": "GB",
-      "published": "2026-12-19T15:53:28.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "61abb99d7dfd"
-    },
-    {
-      "id": "39f18c35d069",
-      "topic": "sports",
-      "title": "Emotional Root leads England before Ackerman ton",
-      "snippet": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o",
-      "sourceId": "bbc-sport",
-      "publisher": "BBC Sport",
-      "country": "GB",
-      "published": "2026-12-19T15:53:14.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "39f18c35d069"
-    },
-    {
       "id": "2e7c2ea776f7",
       "topic": "technology",
       "title": "Karnataka: Tusker that killed four persons in Kodagu captured, moved to Dubare elephant camp",
@@ -1261,314 +1891,6 @@
       "firstSeen": "2026-12-19T11:38:20.912Z",
       "singleSource": true,
       "clusterId": "2e7c2ea776f7"
-    },
-    {
-      "id": "b46e08571e02",
-      "topic": "geopolitics",
-      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-      "snippet": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit",
-      "sourceId": "aljazeera-news",
-      "publisher": "Al Jazeera",
-      "country": "QA",
-      "published": "2026-12-19T15:45:05.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "b46e08571e02"
-    },
-    {
-      "id": "1841e82d0691",
-      "topic": "geopolitics",
-      "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-      "snippet": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian…",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-      "sourceId": "guardian-world",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T15:44:06.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "1841e82d0691"
-    },
-    {
-      "id": "a99ad1610dd8",
-      "topic": "geopolitics",
-      "title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon",
-      "snippet": "Local authorities said boxes of cigarettes carried by balloons that came from Belarus hit a parked plane at Kaunas airport. Ryanair said the plane was not damaged.",
-      "url": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-all-1573-rdf",
-      "sourceId": "dw-all",
-      "publisher": "Deutsche Welle",
-      "country": "DE",
-      "published": "2026-12-19T15:37:00.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "a99ad1610dd8"
-    },
-    {
-      "id": "d1a2dc02f23a",
-      "topic": "sports",
-      "title": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
-      "snippet": "Earps saves sixth penalty in four days Chelsea extend lead at top after beating Brighton Former England goalkeeper Mary Earps saved her sixth penalty in four days as London City Lionesses secured a 1-0 win at Aston…",
-      "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
-      "sourceId": "guardian-sport",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T15:36:58.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "bbecf1950c56"
-    },
-    {
-      "id": "a6df67ee2f44",
-      "topic": "geopolitics",
-      "title": "FDA clears cancer blood test, but does it save lives?",
-      "snippet": "The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?",
-      "url": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf",
-      "sourceId": "dw-all",
-      "publisher": "Deutsche Welle",
-      "country": "DE",
-      "published": "2026-12-19T15:36:00.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "a6df67ee2f44"
-    },
-    {
-      "id": "5d2bd9285458",
-      "topic": "sports",
-      "title": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
-      "snippet": "To win a league built around the star power, Vancouver’s key moment came from two unexpected substitutes Throughout the week of MLS Cup, the rain in Vancouver has refused to relent. It hasn’t been notable for any…",
-      "url": "https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda",
-      "sourceId": "guardian-sport",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T15:32:04.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "5d2bd9285458"
-    },
-    {
-      "id": "81d006a1160e",
-      "topic": "geopolitics",
-      "title": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
-      "snippet": "Allesha De’One Young charged with murder after allegedly shooting dead two girls involved in fight with her children An Ohio woman accused of fatally shooting two girls involved in a fight with her daughter struck one…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
-      "sourceId": "guardian-world",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T15:30:15.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "81d006a1160e"
-    },
-    {
-      "id": "6874971a9131",
-      "topic": "geopolitics",
-      "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
-      "snippet": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years. James…",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-      "sourceId": "guardian-world",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T15:19:00.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "6874971a9131"
-    },
-    {
-      "id": "9adceded24e0",
-      "topic": "sports",
-      "title": "Tamil Nadu’s hero Andre delighted with fulfilling his role",
-      "snippet": "The 20-year-old fees he has improved his shot selection and is maturing as a batter",
-      "url": "https://www.thehindu.com/sport/cricket/tamil-nadus-hero-andre-delighted-with-fulfilling-his-role/article71835799.ece",
-      "sourceId": "thehindu-sport",
-      "publisher": "The Hindu",
-      "country": "IN",
-      "published": "2026-12-19T15:17:43.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "9adceded24e0"
-    },
-    {
-      "id": "869c3e220b67",
-      "topic": "sports",
-      "title": "‘It’s unacceptable’: Mike Brown tears into struggling Knicks after seventh loss in 10 games",
-      "snippet": "Defending NBA champions have lost seven of last 10 Wizards beat New York 108-105 without Anthony Davis Brunson misses two crucial free throws in final seconds The defending champions are in a funk, and their coach is…",
-      "url": "https://www.theguardian.com/sport/2026/dec/19/new-york-knicks-mike-brown-washington-wizards-nba-slump",
-      "sourceId": "guardian-sport",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T15:16:35.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "869c3e220b67"
-    },
-    {
-      "id": "e67d0320804b",
-      "topic": "geopolitics",
-      "title": "Thomas Müller wins 36th career trophy with MLS Cup victory",
-      "snippet": "Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year.",
-      "url": "https://www.dw.com/en/thomas-m%C3%BCller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-rdf",
-      "sourceId": "dw-all",
-      "publisher": "Deutsche Welle",
-      "country": "DE",
-      "published": "2026-12-19T15:14:00.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "e67d0320804b"
-    },
-    {
-      "id": "460d9b6cc008",
-      "topic": "geopolitics",
-      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-      "snippet": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others",
-      "sourceId": "aljazeera-news",
-      "publisher": "Al Jazeera",
-      "country": "QA",
-      "published": "2026-12-19T15:11:18.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "460d9b6cc008"
-    },
-    {
-      "id": "30f11e31f50d",
-      "topic": "sports",
-      "title": "National ranking table tennis tournament returns to Chennai after 12 years",
-      "snippet": "",
-      "url": "https://www.thehindu.com/sport/national-ranking-table-tennis-tournament-returns-to-chennai-after-12-years/article71835650.ece",
-      "sourceId": "thehindu-sport",
-      "publisher": "The Hindu",
-      "country": "IN",
-      "published": "2026-12-19T15:10:06.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "30f11e31f50d"
-    },
-    {
-      "id": "07293b8b2952",
-      "topic": "sports",
-      "title": "MLB bans Pride Night uniforms and rainbow caps citing ‘needless, counterproductive controversy’",
-      "snippet": "Dodgers and Giants lose special uniform exemptions Clubs can continue to host LGBTQ+ celebrations Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the…",
-      "url": "https://www.theguardian.com/sport/2026/dec/19/mlb-pride-night-rainbow-caps-uniforms-ban-giants",
-      "sourceId": "guardian-sport",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T15:04:50.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "07293b8b2952"
-    },
-    {
-      "id": "29be072d56ff",
-      "topic": "geopolitics",
-      "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-      "snippet": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will…",
-      "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
-      "sourceId": "guardian-world",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T15:00:40.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "29be072d56ff"
-    },
-    {
-      "id": "5a5a3eb1d5ce",
-      "topic": "geopolitics",
-      "title": "‘Catastrophe’: why the BBC funding row gripped the UK",
-      "snippet": "That the prime minister would take time out from matters of war and peace to focus on the public broadcaster is testament to a divisive British obsession “ Burnham’s Biggest Cock-up,” screamed the front-page headline…",
-      "url": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham",
-      "sourceId": "guardian-world",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T15:00:39.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "5a5a3eb1d5ce"
-    },
-    {
-      "id": "33b58c936253",
-      "topic": "geopolitics",
-      "title": "Three die in Derry house fire",
-      "snippet": "Two others receiving hospital treatment for smoke inhalation from blaze attended by more than 30 firefighters Three people have died after a house fire broke out in the Creggan area of Derry. At the height of the blaze…",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
-      "sourceId": "guardian-world",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T14:48:23.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "33b58c936253"
-    },
-    {
-      "id": "2248ab7d75e1",
-      "topic": "sports",
-      "title": "Brentford 1-4 Newcastle United: Premier League – as it happened",
-      "snippet": "Caoimhín Kelleher’s red card proved pivotal as Newcastle delivered a counterattacking clinic with Harvey Barnes on target twice Newcastle kick off and spring upfield quickly … Na, na na, na na na naaaaa … “Hey Jude”…",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
-      "sourceId": "guardian-sport",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T14:41:49.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "2248ab7d75e1"
-    },
-    {
-      "id": "86ae7caa7a4c",
-      "topic": "sports",
-      "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
-      "snippet": "The rule is simple: if Brentford get to half-time with 11 men, they do not lose. But they did not, with Caoimhín Kelleher sent off after 31 minutes, and so they did. Newcastle inflicted on Keith Andrews’s side their…",
-      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
-      "sourceId": "guardian-sport",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T14:37:51.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "86ae7caa7a4c"
-    },
-    {
-      "id": "bbecf1950c56",
-      "topic": "sports",
-      "title": "Earps saves penalty as London City win at Aston Villa",
-      "snippet": "London City Lionesses narrowly beat Aston Villa to secure a vital three points after goalkeeper Mary Earps saves a penalty in the first half.",
-      "url": "https://www.bbc.co.ukundefined/",
-      "sourceId": "bbc-sport",
-      "publisher": "BBC Sport",
-      "country": "GB",
-      "published": "2026-12-19T14:36:55.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "bbecf1950c56"
-    },
-    {
-      "id": "e9e31991341e",
-      "topic": "sports",
-      "title": "Vijay Hazare Trophy: Andre stamps his authority in TN’s victory over MP",
-      "snippet": "The vice-captain scores a brilliant 123-ball 170 as the southern side notches up its third straight win; Shubham’s 96 bears no fruit; Andhra downs Bihar in a match that had four centurions",
-      "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-andre-stamps-his-authority-in-tns-victory-over-mp/article71835588.ece",
-      "sourceId": "thehindu-sport",
-      "publisher": "The Hindu",
-      "country": "IN",
-      "published": "2026-12-19T14:35:07.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "e9e31991341e"
-    },
-    {
-      "id": "264ebf222d03",
-      "topic": "geopolitics",
-      "title": "Death toll in migrant shipwreck off Italy rises to 19, including nine children",
-      "snippet": "The latest victims were a woman, a man and two children. Rescuers were working to determine whether any other migrants remain missing",
-      "url": "https://www.thehindu.com/news/international/death-toll-in-migrant-shipwreck-off-italy-rises-to-19-including-nine-children/article71835559.ece",
-      "sourceId": "thehindu-international",
-      "publisher": "The Hindu",
-      "country": "IN",
-      "published": "2026-12-19T14:34:32.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "264ebf222d03"
     },
     {
       "id": "953a5bab62ec",
@@ -1599,20 +1921,6 @@
       "clusterId": "9a83efe3158a"
     },
     {
-      "id": "68ff76a8fcbc",
-      "topic": "sports",
-      "title": "Hazare Trophy: Garg, Juyal and pacers power Uttar Pradesh to big win",
-      "snippet": "",
-      "url": "https://www.thehindu.com/sport/hazare-trophy-garg-juyal-and-pacers-power-uttar-pradesh-to-big-win/article71835479.ece",
-      "sourceId": "thehindu-sport",
-      "publisher": "The Hindu",
-      "country": "IN",
-      "published": "2026-12-19T14:14:01.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "68ff76a8fcbc"
-    },
-    {
       "id": "68fe0de9350d",
       "topic": "finance",
       "title": "Domestically-refined gold worth ₹23,690 crore delivered through MCX",
@@ -1627,34 +1935,6 @@
       "clusterId": "68fe0de9350d"
     },
     {
-      "id": "dc28a99741a9",
-      "topic": "geopolitics",
-      "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
-      "snippet": "Hamas political bureau member Bassem Naim called the premier’s comments the day before ‘a blatant disregard for everything agreed upon with the Board of Peace’",
-      "url": "https://www.thehindu.com/news/international/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/article71835314.ece",
-      "sourceId": "thehindu-international",
-      "publisher": "The Hindu",
-      "country": "IN",
-      "published": "2026-12-19T14:04:35.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "dc28a99741a9"
-    },
-    {
-      "id": "73b0e71478ad",
-      "topic": "geopolitics",
-      "title": "Refugee in Hull filmed being kicked in face launches legal challenge after police shut case",
-      "snippet": "Mustafa Yagoub Bashara was knocked unconscious by a white man in filmed attack Warning: this article contains graphic content that some people may find upsetting A Sudanese refugee who was kicked in the face by a white…",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case",
-      "sourceId": "guardian-world",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T14:00:39.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "73b0e71478ad"
-    },
-    {
       "id": "e63e72b3b61e",
       "topic": "technology",
       "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
@@ -1667,20 +1947,6 @@
       "firstSeen": "2026-12-19T16:40:18.113Z",
       "singleSource": true,
       "clusterId": "e63e72b3b61e"
-    },
-    {
-      "id": "01d914ea0f81",
-      "topic": "geopolitics",
-      "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
-      "snippet": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting…",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
-      "sourceId": "guardian-world",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T14:00:38.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "01d914ea0f81"
     },
     {
       "id": "eec795efd12e",
@@ -1711,20 +1977,6 @@
       "clusterId": "0a3928f3a8dd"
     },
     {
-      "id": "d021ed24822f",
-      "topic": "sports",
-      "title": "Vijay Hazare Trophy: Pant’s belligerent hundred sets up Delhi’s first win",
-      "snippet": "The captain bounces back after a couple of failures to power his side to 376 for nine; Badoni produces an all-round performance; Rajasthan falls well short in the daunting chase",
-      "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-pants-belligerent-hundred-sets-up-delhis-first-win/article71835387.ece",
-      "sourceId": "thehindu-sport",
-      "publisher": "The Hindu",
-      "country": "IN",
-      "published": "2026-12-19T13:42:33.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "d021ed24822f"
-    },
-    {
       "id": "efbb0bbb2163",
       "topic": "technology",
       "title": "Why monsoon deficit in parts of northwestern India is driving more migratory birds to Keralam this season",
@@ -1737,132 +1989,6 @@
       "firstSeen": "2026-12-19T11:38:20.912Z",
       "singleSource": true,
       "clusterId": "efbb0bbb2163"
-    },
-    {
-      "id": "56282254a813",
-      "topic": "geopolitics",
-      "title": "Fresh clashes in Bangladesh leave 20 injured amid Hasina's planned return",
-      "snippet": "The developments come as Bangladesh faces growing political tensions over Hasina's possible return, with her banned party stepping up protests and the government tightening security across the country",
-      "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-20-injured-amid-hasinas-planned-return/article71835170.ece",
-      "sourceId": "thehindu-international",
-      "publisher": "The Hindu",
-      "country": "IN",
-      "published": "2026-12-19T13:36:38.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "56282254a813"
-    },
-    {
-      "id": "b9f1b5e9718b",
-      "topic": "geopolitics",
-      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-      "snippet": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes",
-      "sourceId": "aljazeera-news",
-      "publisher": "Al Jazeera",
-      "country": "QA",
-      "published": "2026-12-19T13:33:31.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "b9f1b5e9718b"
-    },
-    {
-      "id": "837bace9fad0",
-      "topic": "geopolitics",
-      "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
-      "snippet": "The country has ‌been on high alert ever since scenes of street violence on October 17 shocked the nation, sparking a debate ‌about police shortcomings and a lack of foresight",
-      "url": "https://www.thehindu.com/news/international/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping/article71835267.ece",
-      "sourceId": "thehindu-international",
-      "publisher": "The Hindu",
-      "country": "IN",
-      "published": "2026-12-19T13:33:00.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "837bace9fad0"
-    },
-    {
-      "id": "4c6bf3786201",
-      "topic": "sports",
-      "title": "Funeral home worker Sevada aiming to shock Littler",
-      "snippet": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo",
-      "sourceId": "bbc-sport",
-      "publisher": "BBC Sport",
-      "country": "GB",
-      "published": "2026-12-19T13:30:33.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "4c6bf3786201"
-    },
-    {
-      "id": "f28c55f68b30",
-      "topic": "geopolitics",
-      "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-      "snippet": "The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
-      "sourceId": "aljazeera-news",
-      "publisher": "Al Jazeera",
-      "country": "QA",
-      "published": "2026-12-19T13:29:43.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "f28c55f68b30"
-    },
-    {
-      "id": "20eaacac3d15",
-      "topic": "geopolitics",
-      "title": "French police arrest hundreds as cost-of-living protests sweep country",
-      "snippet": "French police arrest 662 people; Interior Ministry estimates 73,000 people took part in protests across the country.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests",
-      "sourceId": "aljazeera-news",
-      "publisher": "Al Jazeera",
-      "country": "QA",
-      "published": "2026-12-19T13:26:57.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "20eaacac3d15"
-    },
-    {
-      "id": "e904b3a52cbe",
-      "topic": "geopolitics",
-      "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-      "snippet": "Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia",
-      "sourceId": "aljazeera-news",
-      "publisher": "Al Jazeera",
-      "country": "QA",
-      "published": "2026-12-19T13:21:25.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "e904b3a52cbe"
-    },
-    {
-      "id": "4eea6b67de16",
-      "topic": "geopolitics",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "snippet": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
-      "sourceId": "bbc-world",
-      "publisher": "BBC News",
-      "country": "GB",
-      "published": "2026-12-19T13:01:23.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "4eea6b67de16"
-    },
-    {
-      "id": "60da2a91fc1e",
-      "topic": "geopolitics",
-      "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
-      "snippet": "The Trump administration’s politicized approach to crises fuels chaos and misinformation during critical moments With a poorly handled hantavirus outbreak, rumors of Siberian plague and the hasty detonation of lead…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
-      "sourceId": "guardian-world",
-      "publisher": "The Guardian",
-      "country": "GB",
-      "published": "2026-12-19T13:00:36.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "60da2a91fc1e"
     },
     {
       "id": "26a36376d9d7",
@@ -1893,20 +2019,6 @@
       "clusterId": "77eb620f1af3"
     },
     {
-      "id": "50d00eca1166",
-      "topic": "entertainment",
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "snippet": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
-      "sourceId": "bbc-entertainment",
-      "publisher": "BBC News",
-      "country": "GB",
-      "published": "2026-12-19T12:37:58.000Z",
-      "firstSeen": "2026-12-19T11:38:20.912Z",
-      "singleSource": true,
-      "clusterId": "50d00eca1166"
-    },
-    {
       "id": "b6d0ea437caf",
       "topic": "economics",
       "title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
@@ -1933,20 +2045,6 @@
       "firstSeen": "2026-12-19T16:40:18.113Z",
       "singleSource": true,
       "clusterId": "2bf3baafbd3e"
-    },
-    {
-      "id": "c29fd35a7a4a",
-      "topic": "geopolitics",
-      "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-      "snippet": "Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us",
-      "sourceId": "aljazeera-news",
-      "publisher": "Al Jazeera",
-      "country": "QA",
-      "published": "2026-12-19T12:35:33.000Z",
-      "firstSeen": "2026-12-19T16:40:18.113Z",
-      "singleSource": true,
-      "clusterId": "c29fd35a7a4a"
     },
     {
       "id": "5cf82f2d8c9c",
@@ -2087,20 +2185,6 @@
       "firstSeen": "2026-12-19T11:38:20.912Z",
       "singleSource": true,
       "clusterId": "3a3ced6eb4d3"
-    },
-    {
-      "id": "de97b1334925",
-      "topic": "technology",
-      "title": "NCPCR releases draft guidelines on social media use by children; seeks public comments",
-      "snippet": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India",
-      "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
-      "sourceId": "thehindu-scitech",
-      "publisher": "The Hindu",
-      "country": "IN",
-      "published": "2026-12-19T07:42:22.000Z",
-      "firstSeen": "2026-12-19T11:38:20.912Z",
-      "singleSource": true,
-      "clusterId": "de97b1334925"
     },
     {
       "id": "621f90074c5a",
@@ -3416,7 +3500,7 @@
       "published": "2026-12-18T08:25:12.000Z",
       "firstSeen": "2026-12-18T12:11:08.995Z",
       "singleSource": true,
-      "clusterId": "ed078a1cffb0"
+      "clusterId": "d33ce85450e6"
     },
     {
       "id": "0d8a13b42e0e",
@@ -3542,7 +3626,7 @@
       "published": "2026-12-18T06:59:28.000Z",
       "firstSeen": "2026-12-18T12:11:08.995Z",
       "singleSource": true,
-      "clusterId": "ed078a1cffb0"
+      "clusterId": "1a98ccc330b1"
     },
     {
       "id": "146177c89c4f",
@@ -4021,34 +4105,6 @@
       "clusterId": "33a215fccdfc"
     },
     {
-      "id": "ebaa8b10f334",
-      "topic": "technology",
-      "title": "EU fines TikTok $2 billion for 'addictive' design",
-      "snippet": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6082695/eu-fines-tiktok-2-billion-for-addictive-design",
-      "sourceId": "npr-technology",
-      "publisher": "NPR",
-      "country": "US",
-      "published": "2026-12-17T23:24:30.000Z",
-      "firstSeen": "2026-12-18T04:27:50.644Z",
-      "singleSource": true,
-      "clusterId": "ed078a1cffb0"
-    },
-    {
-      "id": "e223a2c59c34",
-      "topic": "technology",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "snippet": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-      "sourceId": "bbc-technology",
-      "publisher": "BBC News",
-      "country": "GB",
-      "published": "2026-12-17T23:22:33.000Z",
-      "firstSeen": "2026-12-17T21:52:41.519Z",
-      "singleSource": true,
-      "clusterId": "e223a2c59c34"
-    },
-    {
       "id": "2330afbf26d6",
       "topic": "economics",
       "title": "New York City passes law to regulate Amazon deliveries in win for Mamdani",
@@ -4061,34 +4117,6 @@
       "firstSeen": "2026-12-18T21:41:27.898Z",
       "singleSource": true,
       "clusterId": "2330afbf26d6"
-    },
-    {
-      "id": "d1b98bc9dd4c",
-      "topic": "technology",
-      "title": "A gunman's mosque attack video went viral on X. Experts say years ago, it wouldn't have",
-      "snippet": "A gunman's livestreamed video attacking a mosque in Milwaukee has been viewed millions of times on the platform X. It's raising concerns about the virality of such content, and failures to rein it in.",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6078565/a-gunmans-mosque-attack-video-went-viral-on-x-experts-say-years-ago-it-wouldnt-have",
-      "sourceId": "npr-technology",
-      "publisher": "NPR",
-      "country": "US",
-      "published": "2026-12-17T22:31:50.000Z",
-      "firstSeen": "2026-12-18T04:27:50.644Z",
-      "singleSource": true,
-      "clusterId": "d1b98bc9dd4c"
-    },
-    {
-      "id": "ed078a1cffb0",
-      "topic": "technology",
-      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-      "snippet": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
-      "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-      "sourceId": "npr-technology",
-      "publisher": "NPR",
-      "country": "US",
-      "published": "2026-12-17T22:09:22.000Z",
-      "firstSeen": "2026-12-18T04:27:50.644Z",
-      "singleSource": true,
-      "clusterId": "ed078a1cffb0"
     },
     {
       "id": "b25508c93ebf",
@@ -4397,20 +4425,6 @@
       "firstSeen": "2026-12-17T21:52:41.519Z",
       "singleSource": true,
       "clusterId": "d37e9ca4ee9a"
-    },
-    {
-      "id": "595214a57771",
-      "topic": "economics",
-      "title": "A.M. Naik, the man who kept L&T independent, dies at 84",
-      "snippet": "He steered the company through turbulent times, including hostile takeover attempts by Reliance. Among his landmark decisions was the demerger of the cement business, which was transferred to the Aditya Birla Group…",
-      "url": "https://www.thehindu.com/business/Industry/am-naik-the-man-who-kept-lt-independent-dies-at-84/article71823512.ece",
-      "sourceId": "thehindu-business",
-      "publisher": "The Hindu",
-      "country": "IN",
-      "published": "2026-12-17T14:33:28.000Z",
-      "firstSeen": "2026-12-16T16:50:02.014Z",
-      "singleSource": true,
-      "clusterId": "595214a57771"
     },
     {
       "id": "ad1c3c418fe4",
@@ -6611,20 +6625,6 @@
       "clusterId": "d3303302ea33"
     },
     {
-      "id": "72af7fd53e83",
-      "topic": "entertainment",
-      "title": "Ocean Colour Scene pull out just hours before gig",
-      "snippet": "The band apologise to fans and say they hope to reschedule the show for early 2027.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0z41x5v0o",
-      "sourceId": "bbc-entertainment",
-      "publisher": "BBC News",
-      "country": "GB",
-      "published": "2026-12-13T11:29:59.000Z",
-      "firstSeen": "2026-12-14T07:27:40.359Z",
-      "singleSource": true,
-      "clusterId": "72af7fd53e83"
-    },
-    {
       "id": "2c933dbea734",
       "topic": "movies",
       "title": "Massive screens and gen Z teens: how cinema came back from the brink",
@@ -6739,6 +6739,494 @@
   ],
   "clusters": [
     {
+      "id": "fe3b1b8ef919",
+      "topic": "sports",
+      "leadId": "fe3b1b8ef919",
+      "storyIds": [
+        "fe3b1b8ef919"
+      ],
+      "publishers": [
+        "The Hindu"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T03:58:19.000Z"
+    },
+    {
+      "id": "50d00eca1166",
+      "topic": "entertainment",
+      "leadId": "50d00eca1166",
+      "storyIds": [
+        "50d00eca1166"
+      ],
+      "publishers": [
+        "BBC News"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T03:56:01.000Z"
+    },
+    {
+      "id": "b084db317d92",
+      "topic": "sports",
+      "leadId": "b084db317d92",
+      "storyIds": [
+        "b084db317d92"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T03:48:31.000Z"
+    },
+    {
+      "id": "e3ba70894a9e",
+      "topic": "sports",
+      "leadId": "e3ba70894a9e",
+      "storyIds": [
+        "e3ba70894a9e"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T03:39:03.000Z"
+    },
+    {
+      "id": "ccacc5b5b437",
+      "topic": "sports",
+      "leadId": "ccacc5b5b437",
+      "storyIds": [
+        "ccacc5b5b437"
+      ],
+      "publishers": [
+        "The Hindu"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T03:37:22.000Z"
+    },
+    {
+      "id": "e41d734fbe1e",
+      "topic": "technology",
+      "leadId": "e41d734fbe1e",
+      "storyIds": [
+        "e41d734fbe1e"
+      ],
+      "publishers": [
+        "The Hindu"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T03:33:22.000Z"
+    },
+    {
+      "id": "de474ed404f4",
+      "topic": "geopolitics",
+      "leadId": "de474ed404f4",
+      "storyIds": [
+        "de474ed404f4",
+        "502d62eb59e8",
+        "73da9603ed33"
+      ],
+      "publishers": [
+        "The Hindu",
+        "Al Jazeera",
+        "Deutsche Welle"
+      ],
+      "independentSources": 3,
+      "multiSource": true,
+      "latest": "2026-12-20T03:30:00.000Z"
+    },
+    {
+      "id": "91a106bd0a4b",
+      "topic": "geopolitics",
+      "leadId": "91a106bd0a4b",
+      "storyIds": [
+        "91a106bd0a4b",
+        "96820d1c7230"
+      ],
+      "publishers": [
+        "The Guardian",
+        "The Hindu"
+      ],
+      "independentSources": 2,
+      "multiSource": true,
+      "latest": "2026-12-20T03:22:37.000Z"
+    },
+    {
+      "id": "cce8a56b30b0",
+      "topic": "geopolitics",
+      "leadId": "cce8a56b30b0",
+      "storyIds": [
+        "cce8a56b30b0"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T03:19:54.000Z"
+    },
+    {
+      "id": "2766c8d9b64b",
+      "topic": "geopolitics",
+      "leadId": "2766c8d9b64b",
+      "storyIds": [
+        "2766c8d9b64b"
+      ],
+      "publishers": [
+        "Al Jazeera"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T03:14:20.000Z"
+    },
+    {
+      "id": "ce86e9eb33ee",
+      "topic": "geopolitics",
+      "leadId": "ce86e9eb33ee",
+      "storyIds": [
+        "ce86e9eb33ee"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T03:07:36.000Z"
+    },
+    {
+      "id": "39a52b034af8",
+      "topic": "sports",
+      "leadId": "39a52b034af8",
+      "storyIds": [
+        "39a52b034af8"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T02:39:37.000Z"
+    },
+    {
+      "id": "282956d09208",
+      "topic": "geopolitics",
+      "leadId": "282956d09208",
+      "storyIds": [
+        "282956d09208"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T02:27:23.000Z"
+    },
+    {
+      "id": "d8b0a3b2d590",
+      "topic": "geopolitics",
+      "leadId": "d8b0a3b2d590",
+      "storyIds": [
+        "d8b0a3b2d590"
+      ],
+      "publishers": [
+        "The Hindu"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T01:38:59.000Z"
+    },
+    {
+      "id": "87b3a01ca8bc",
+      "topic": "geopolitics",
+      "leadId": "87b3a01ca8bc",
+      "storyIds": [
+        "87b3a01ca8bc"
+      ],
+      "publishers": [
+        "The Hindu"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T01:19:25.000Z"
+    },
+    {
+      "id": "be587c8106d8",
+      "topic": "geopolitics",
+      "leadId": "be587c8106d8",
+      "storyIds": [
+        "be587c8106d8"
+      ],
+      "publishers": [
+        "BBC News"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T01:15:27.000Z"
+    },
+    {
+      "id": "ac0e4ff5f6d4",
+      "topic": "geopolitics",
+      "leadId": "ac0e4ff5f6d4",
+      "storyIds": [
+        "ac0e4ff5f6d4"
+      ],
+      "publishers": [
+        "Al Jazeera"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T00:54:42.000Z"
+    },
+    {
+      "id": "1ee2288cf9f8",
+      "topic": "geopolitics",
+      "leadId": "1ee2288cf9f8",
+      "storyIds": [
+        "1ee2288cf9f8"
+      ],
+      "publishers": [
+        "BBC News"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T00:49:44.000Z"
+    },
+    {
+      "id": "62cf7577e17f",
+      "topic": "sports",
+      "leadId": "62cf7577e17f",
+      "storyIds": [
+        "62cf7577e17f"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T00:41:13.000Z"
+    },
+    {
+      "id": "d4790e1f4aca",
+      "topic": "technology",
+      "leadId": "d4790e1f4aca",
+      "storyIds": [
+        "d4790e1f4aca"
+      ],
+      "publishers": [
+        "BBC News"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T00:40:33.000Z"
+    },
+    {
+      "id": "305e5975f5f8",
+      "topic": "economics",
+      "leadId": "305e5975f5f8",
+      "storyIds": [
+        "305e5975f5f8"
+      ],
+      "publishers": [
+        "NPR"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T00:38:41.000Z"
+    },
+    {
+      "id": "c321bbb59a1a",
+      "topic": "geopolitics",
+      "leadId": "c321bbb59a1a",
+      "storyIds": [
+        "c321bbb59a1a"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T00:29:45.000Z"
+    },
+    {
+      "id": "4e20c51d473a",
+      "topic": "geopolitics",
+      "leadId": "4e20c51d473a",
+      "storyIds": [
+        "4e20c51d473a",
+        "63b2aec31f81"
+      ],
+      "publishers": [
+        "The Hindu",
+        "Deutsche Welle"
+      ],
+      "independentSources": 2,
+      "multiSource": true,
+      "latest": "2026-12-20T00:26:00.000Z"
+    },
+    {
+      "id": "444e931fb532",
+      "topic": "sports",
+      "leadId": "444e931fb532",
+      "storyIds": [
+        "444e931fb532"
+      ],
+      "publishers": [
+        "BBC Sport"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T00:22:01.000Z"
+    },
+    {
+      "id": "00ea812ca741",
+      "topic": "sports",
+      "leadId": "00ea812ca741",
+      "storyIds": [
+        "00ea812ca741"
+      ],
+      "publishers": [
+        "BBC Sport"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T00:15:33.000Z"
+    },
+    {
+      "id": "b0804bc2f048",
+      "topic": "sports",
+      "leadId": "b0804bc2f048",
+      "storyIds": [
+        "b0804bc2f048"
+      ],
+      "publishers": [
+        "BBC Sport"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T00:01:47.000Z"
+    },
+    {
+      "id": "c7f2aa284d9b",
+      "topic": "sports",
+      "leadId": "c7f2aa284d9b",
+      "storyIds": [
+        "c7f2aa284d9b"
+      ],
+      "publishers": [
+        "BBC Sport"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T00:01:36.000Z"
+    },
+    {
+      "id": "4b9de3d503c6",
+      "topic": "sports",
+      "leadId": "4b9de3d503c6",
+      "storyIds": [
+        "4b9de3d503c6"
+      ],
+      "publishers": [
+        "BBC Sport"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T00:01:33.000Z"
+    },
+    {
+      "id": "5db2796ae673",
+      "topic": "geopolitics",
+      "leadId": "5db2796ae673",
+      "storyIds": [
+        "5db2796ae673"
+      ],
+      "publishers": [
+        "Al Jazeera"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-20T00:00:26.000Z"
+    },
+    {
+      "id": "0321607c8a37",
+      "topic": "sports",
+      "leadId": "0321607c8a37",
+      "storyIds": [
+        "0321607c8a37"
+      ],
+      "publishers": [
+        "BBC Sport"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T23:57:30.000Z"
+    },
+    {
+      "id": "a1cecd601a25",
+      "topic": "geopolitics",
+      "leadId": "a1cecd601a25",
+      "storyIds": [
+        "a1cecd601a25",
+        "bb5e8362825b",
+        "849de37fa61d"
+      ],
+      "publishers": [
+        "Deutsche Welle",
+        "The Hindu",
+        "Al Jazeera"
+      ],
+      "independentSources": 3,
+      "multiSource": true,
+      "latest": "2026-12-19T23:46:30.000Z"
+    },
+    {
+      "id": "a55e2d0f6cac",
+      "topic": "sports",
+      "leadId": "a55e2d0f6cac",
+      "storyIds": [
+        "a55e2d0f6cac"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T23:44:55.000Z"
+    },
+    {
+      "id": "08e45f22c36a",
+      "topic": "geopolitics",
+      "leadId": "08e45f22c36a",
+      "storyIds": [
+        "08e45f22c36a"
+      ],
+      "publishers": [
+        "Al Jazeera"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T23:44:32.000Z"
+    },
+    {
+      "id": "befb144b51d4",
+      "topic": "geopolitics",
+      "leadId": "befb144b51d4",
+      "storyIds": [
+        "befb144b51d4"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T23:43:01.000Z"
+    },
+    {
       "id": "e85311ba99b3",
       "topic": "sports",
       "leadId": "e85311ba99b3",
@@ -6750,7 +7238,311 @@
       ],
       "independentSources": 1,
       "multiSource": false,
-      "latest": "2026-12-19T20:56:08.000Z"
+      "latest": "2026-12-19T23:41:21.000Z"
+    },
+    {
+      "id": "df58d79ddb23",
+      "topic": "sports",
+      "leadId": "df58d79ddb23",
+      "storyIds": [
+        "df58d79ddb23"
+      ],
+      "publishers": [
+        "The Hindu"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T23:40:27.000Z"
+    },
+    {
+      "id": "f15d15366985",
+      "topic": "sports",
+      "leadId": "f15d15366985",
+      "storyIds": [
+        "f15d15366985"
+      ],
+      "publishers": [
+        "BBC Sport"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T23:39:27.000Z"
+    },
+    {
+      "id": "6f208f84c3bb",
+      "topic": "geopolitics",
+      "leadId": "6f208f84c3bb",
+      "storyIds": [
+        "6f208f84c3bb"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T23:16:17.000Z"
+    },
+    {
+      "id": "ab12ba852f32",
+      "topic": "geopolitics",
+      "leadId": "ab12ba852f32",
+      "storyIds": [
+        "ab12ba852f32"
+      ],
+      "publishers": [
+        "Al Jazeera"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T23:11:19.000Z"
+    },
+    {
+      "id": "f3ebdae91bc0",
+      "topic": "technology",
+      "leadId": "f3ebdae91bc0",
+      "storyIds": [
+        "f3ebdae91bc0"
+      ],
+      "publishers": [
+        "BBC News"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T23:05:29.000Z"
+    },
+    {
+      "id": "27780a69ae58",
+      "topic": "sports",
+      "leadId": "27780a69ae58",
+      "storyIds": [
+        "27780a69ae58"
+      ],
+      "publishers": [
+        "BBC Sport"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T22:58:57.000Z"
+    },
+    {
+      "id": "0f93763f8838",
+      "topic": "sports",
+      "leadId": "0f93763f8838",
+      "storyIds": [
+        "0f93763f8838"
+      ],
+      "publishers": [
+        "BBC Sport"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T22:50:08.000Z"
+    },
+    {
+      "id": "4eab5a851ddb",
+      "topic": "geopolitics",
+      "leadId": "4eab5a851ddb",
+      "storyIds": [
+        "4eab5a851ddb",
+        "13913b804375",
+        "344cb1242995"
+      ],
+      "publishers": [
+        "Al Jazeera",
+        "The Hindu",
+        "The Guardian"
+      ],
+      "independentSources": 3,
+      "multiSource": true,
+      "latest": "2026-12-19T22:47:05.000Z"
+    },
+    {
+      "id": "2efc3c3dbd80",
+      "topic": "geopolitics",
+      "leadId": "2efc3c3dbd80",
+      "storyIds": [
+        "2efc3c3dbd80"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T22:46:48.000Z"
+    },
+    {
+      "id": "0ca611ff4447",
+      "topic": "sports",
+      "leadId": "0ca611ff4447",
+      "storyIds": [
+        "0ca611ff4447"
+      ],
+      "publishers": [
+        "BBC Sport"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T22:44:58.000Z"
+    },
+    {
+      "id": "7c7d0f95031d",
+      "topic": "geopolitics",
+      "leadId": "7c7d0f95031d",
+      "storyIds": [
+        "7c7d0f95031d"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T22:38:37.000Z"
+    },
+    {
+      "id": "538fd096a04b",
+      "topic": "sports",
+      "leadId": "538fd096a04b",
+      "storyIds": [
+        "538fd096a04b"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T22:30:48.000Z"
+    },
+    {
+      "id": "59525a08732b",
+      "topic": "sports",
+      "leadId": "59525a08732b",
+      "storyIds": [
+        "59525a08732b"
+      ],
+      "publishers": [
+        "BBC Sport"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T22:30:48.000Z"
+    },
+    {
+      "id": "400c5bc88330",
+      "topic": "geopolitics",
+      "leadId": "400c5bc88330",
+      "storyIds": [
+        "400c5bc88330"
+      ],
+      "publishers": [
+        "NPR"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T22:27:10.000Z"
+    },
+    {
+      "id": "99c9b198d63d",
+      "topic": "sports",
+      "leadId": "99c9b198d63d",
+      "storyIds": [
+        "99c9b198d63d"
+      ],
+      "publishers": [
+        "BBC Sport"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T22:10:23.000Z"
+    },
+    {
+      "id": "fadf996d06fb",
+      "topic": "sports",
+      "leadId": "fadf996d06fb",
+      "storyIds": [
+        "fadf996d06fb"
+      ],
+      "publishers": [
+        "BBC Sport"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T21:58:13.000Z"
+    },
+    {
+      "id": "aca43b4d4ded",
+      "topic": "entertainment",
+      "leadId": "aca43b4d4ded",
+      "storyIds": [
+        "aca43b4d4ded"
+      ],
+      "publishers": [
+        "BBC News"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T21:49:01.000Z"
+    },
+    {
+      "id": "dae6e826a019",
+      "topic": "sports",
+      "leadId": "dae6e826a019",
+      "storyIds": [
+        "dae6e826a019",
+        "8f89a7eb1f46"
+      ],
+      "publishers": [
+        "BBC Sport",
+        "The Guardian"
+      ],
+      "independentSources": 2,
+      "multiSource": true,
+      "latest": "2026-12-19T21:47:37.000Z"
+    },
+    {
+      "id": "6ade15b25e95",
+      "topic": "geopolitics",
+      "leadId": "6ade15b25e95",
+      "storyIds": [
+        "6ade15b25e95",
+        "cd4735b93542"
+      ],
+      "publishers": [
+        "BBC News",
+        "Deutsche Welle"
+      ],
+      "independentSources": 2,
+      "multiSource": true,
+      "latest": "2026-12-19T21:30:00.000Z"
+    },
+    {
+      "id": "b751e67c6186",
+      "topic": "sports",
+      "leadId": "b751e67c6186",
+      "storyIds": [
+        "b751e67c6186",
+        "42e200c5949a"
+      ],
+      "publishers": [
+        "BBC Sport",
+        "The Guardian"
+      ],
+      "independentSources": 2,
+      "multiSource": true,
+      "latest": "2026-12-19T21:28:20.000Z"
+    },
+    {
+      "id": "6b90390b754c",
+      "topic": "sports",
+      "leadId": "6b90390b754c",
+      "storyIds": [
+        "6b90390b754c"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T21:13:15.000Z"
     },
     {
       "id": "043a2d2f527b",
@@ -6764,7 +7556,35 @@
       ],
       "independentSources": 1,
       "multiSource": false,
-      "latest": "2026-12-19T20:50:11.000Z"
+      "latest": "2026-12-19T20:58:37.000Z"
+    },
+    {
+      "id": "1544333aa69c",
+      "topic": "sports",
+      "leadId": "1544333aa69c",
+      "storyIds": [
+        "1544333aa69c"
+      ],
+      "publishers": [
+        "The Hindu"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T20:58:35.000Z"
+    },
+    {
+      "id": "c1db699504bf",
+      "topic": "geopolitics",
+      "leadId": "c1db699504bf",
+      "storyIds": [
+        "c1db699504bf"
+      ],
+      "publishers": [
+        "Al Jazeera"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T20:56:48.000Z"
     },
     {
       "id": "8029c8aea459",
@@ -6793,20 +7613,6 @@
       "independentSources": 1,
       "multiSource": false,
       "latest": "2026-12-19T20:48:34.000Z"
-    },
-    {
-      "id": "0f93763f8838",
-      "topic": "sports",
-      "leadId": "0f93763f8838",
-      "storyIds": [
-        "0f93763f8838"
-      ],
-      "publishers": [
-        "BBC Sport"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T20:47:37.000Z"
     },
     {
       "id": "b4d39675d8d9",
@@ -6865,20 +7671,6 @@
       "latest": "2026-12-19T20:38:17.000Z"
     },
     {
-      "id": "b751e67c6186",
-      "topic": "sports",
-      "leadId": "b751e67c6186",
-      "storyIds": [
-        "b751e67c6186"
-      ],
-      "publishers": [
-        "BBC Sport"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T20:35:02.000Z"
-    },
-    {
       "id": "69de60931a90",
       "topic": "sports",
       "leadId": "69de60931a90",
@@ -6891,20 +7683,6 @@
       "independentSources": 1,
       "multiSource": false,
       "latest": "2026-12-19T20:29:47.000Z"
-    },
-    {
-      "id": "4e20c51d473a",
-      "topic": "geopolitics",
-      "leadId": "4e20c51d473a",
-      "storyIds": [
-        "4e20c51d473a"
-      ],
-      "publishers": [
-        "The Hindu"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T20:28:35.000Z"
     },
     {
       "id": "f922922b8438",
@@ -6935,11 +7713,10 @@
       "latest": "2026-12-19T20:24:59.000Z"
     },
     {
-      "id": "5b92a3e8db17",
+      "id": "8ec5df35cd13",
       "topic": "sports",
-      "leadId": "5b92a3e8db17",
+      "leadId": "8ec5df35cd13",
       "storyIds": [
-        "5b92a3e8db17",
         "8ec5df35cd13"
       ],
       "publishers": [
@@ -7090,20 +7867,6 @@
       "latest": "2026-12-19T20:00:18.000Z"
     },
     {
-      "id": "df58d79ddb23",
-      "topic": "sports",
-      "leadId": "df58d79ddb23",
-      "storyIds": [
-        "df58d79ddb23"
-      ],
-      "publishers": [
-        "The Hindu"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T19:51:15.000Z"
-    },
-    {
       "id": "4c5afdadc063",
       "topic": "sports",
       "leadId": "4c5afdadc063",
@@ -7146,20 +7909,6 @@
       "latest": "2026-12-19T19:27:52.000Z"
     },
     {
-      "id": "dae6e826a019",
-      "topic": "sports",
-      "leadId": "dae6e826a019",
-      "storyIds": [
-        "dae6e826a019"
-      ],
-      "publishers": [
-        "BBC Sport"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T19:24:58.000Z"
-    },
-    {
       "id": "ad0792058149",
       "topic": "sports",
       "leadId": "ad0792058149",
@@ -7174,20 +7923,6 @@
       "latest": "2026-12-19T19:24:12.000Z"
     },
     {
-      "id": "91a106bd0a4b",
-      "topic": "geopolitics",
-      "leadId": "91a106bd0a4b",
-      "storyIds": [
-        "91a106bd0a4b"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T19:19:10.000Z"
-    },
-    {
       "id": "45b54d10830e",
       "topic": "geopolitics",
       "leadId": "45b54d10830e",
@@ -7200,20 +7935,6 @@
       "independentSources": 1,
       "multiSource": false,
       "latest": "2026-12-19T19:12:38.000Z"
-    },
-    {
-      "id": "6ade15b25e95",
-      "topic": "geopolitics",
-      "leadId": "6ade15b25e95",
-      "storyIds": [
-        "6ade15b25e95"
-      ],
-      "publishers": [
-        "BBC News"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T19:07:20.000Z"
     },
     {
       "id": "b1ec2102713b",
@@ -7244,20 +7965,6 @@
       "latest": "2026-12-19T19:06:48.000Z"
     },
     {
-      "id": "befb144b51d4",
-      "topic": "geopolitics",
-      "leadId": "befb144b51d4",
-      "storyIds": [
-        "befb144b51d4"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T19:00:45.000Z"
-    },
-    {
       "id": "b637a16f1aad",
       "topic": "sports",
       "leadId": "b637a16f1aad",
@@ -7270,23 +7977,6 @@
       "independentSources": 1,
       "multiSource": false,
       "latest": "2026-12-19T18:58:06.000Z"
-    },
-    {
-      "id": "56282254a813",
-      "topic": "geopolitics",
-      "leadId": "56282254a813",
-      "storyIds": [
-        "56282254a813",
-        "bb5e8362825b",
-        "a1cecd601a25"
-      ],
-      "publishers": [
-        "The Hindu",
-        "Deutsche Welle"
-      ],
-      "independentSources": 2,
-      "multiSource": true,
-      "latest": "2026-12-19T18:57:00.000Z"
     },
     {
       "id": "565b3776b476",
@@ -7303,50 +7993,31 @@
       "latest": "2026-12-19T18:49:48.000Z"
     },
     {
-      "id": "c7f2aa284d9b",
-      "topic": "sports",
-      "leadId": "c7f2aa284d9b",
+      "id": "11f3b781b8fc",
+      "topic": "geopolitics",
+      "leadId": "11f3b781b8fc",
       "storyIds": [
-        "c7f2aa284d9b"
+        "11f3b781b8fc"
+      ],
+      "publishers": [
+        "Deutsche Welle"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-19T18:44:00.000Z"
+    },
+    {
+      "id": "dd4907e1e7e3",
+      "topic": "sports",
+      "leadId": "dd4907e1e7e3",
+      "storyIds": [
+        "dd4907e1e7e3"
       ],
       "publishers": [
         "BBC Sport"
       ],
       "independentSources": 1,
       "multiSource": false,
-      "latest": "2026-12-19T18:46:10.000Z"
-    },
-    {
-      "id": "20eaacac3d15",
-      "topic": "geopolitics",
-      "leadId": "20eaacac3d15",
-      "storyIds": [
-        "20eaacac3d15",
-        "11f3b781b8fc"
-      ],
-      "publishers": [
-        "Al Jazeera",
-        "Deutsche Welle"
-      ],
-      "independentSources": 2,
-      "multiSource": true,
-      "latest": "2026-12-19T18:44:00.000Z"
-    },
-    {
-      "id": "bbecf1950c56",
-      "topic": "sports",
-      "leadId": "bbecf1950c56",
-      "storyIds": [
-        "bbecf1950c56",
-        "d1a2dc02f23a",
-        "dd4907e1e7e3"
-      ],
-      "publishers": [
-        "BBC Sport",
-        "The Guardian"
-      ],
-      "independentSources": 2,
-      "multiSource": true,
       "latest": "2026-12-19T18:37:52.000Z"
     },
     {
@@ -7532,34 +8203,6 @@
       "latest": "2026-12-19T17:37:07.000Z"
     },
     {
-      "id": "c52f267603aa",
-      "topic": "sports",
-      "leadId": "c52f267603aa",
-      "storyIds": [
-        "c52f267603aa"
-      ],
-      "publishers": [
-        "BBC Sport"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T17:35:14.000Z"
-    },
-    {
-      "id": "5dfb8524401c",
-      "topic": "sports",
-      "leadId": "5dfb8524401c",
-      "storyIds": [
-        "5dfb8524401c"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T17:34:56.000Z"
-    },
-    {
       "id": "107863f83488",
       "topic": "geopolitics",
       "leadId": "107863f83488",
@@ -7574,18 +8217,18 @@
       "latest": "2026-12-19T17:22:40.000Z"
     },
     {
-      "id": "36e6f9f1273f",
-      "topic": "sports",
-      "leadId": "36e6f9f1273f",
+      "id": "de97b1334925",
+      "topic": "technology",
+      "leadId": "de97b1334925",
       "storyIds": [
-        "36e6f9f1273f"
+        "de97b1334925"
       ],
       "publishers": [
         "The Hindu"
       ],
       "independentSources": 1,
       "multiSource": false,
-      "latest": "2026-12-19T17:17:38.000Z"
+      "latest": "2026-12-19T17:16:38.000Z"
     },
     {
       "id": "14944d1122cf",
@@ -7616,36 +8259,8 @@
       "latest": "2026-12-19T17:15:03.000Z"
     },
     {
-      "id": "2df687e95810",
-      "topic": "sports",
-      "leadId": "2df687e95810",
-      "storyIds": [
-        "2df687e95810"
-      ],
-      "publishers": [
-        "BBC Sport"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T17:13:03.000Z"
-    },
-    {
-      "id": "5c655d217ccc",
-      "topic": "sports",
-      "leadId": "5c655d217ccc",
-      "storyIds": [
-        "5c655d217ccc"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T17:07:16.000Z"
-    },
-    {
       "id": "0a5d666f9e61",
-      "topic": "geopolitics",
+      "topic": "technology",
       "leadId": "0a5d666f9e61",
       "storyIds": [
         "0a5d666f9e61"
@@ -7656,20 +8271,6 @@
       "independentSources": 1,
       "multiSource": false,
       "latest": "2026-12-19T17:00:41.000Z"
-    },
-    {
-      "id": "444e931fb532",
-      "topic": "sports",
-      "leadId": "444e931fb532",
-      "storyIds": [
-        "444e931fb532"
-      ],
-      "publishers": [
-        "BBC Sport"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T16:55:25.000Z"
     },
     {
       "id": "96e954b502ad",
@@ -7856,20 +8457,6 @@
       "latest": "2026-12-19T16:16:45.000Z"
     },
     {
-      "id": "3cf284e00c8b",
-      "topic": "sports",
-      "leadId": "3cf284e00c8b",
-      "storyIds": [
-        "3cf284e00c8b"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T16:09:16.000Z"
-    },
-    {
       "id": "c0a022f6b6dd",
       "topic": "technology",
       "leadId": "c0a022f6b6dd",
@@ -7884,76 +8471,6 @@
       "latest": "2026-12-19T16:07:20.000Z"
     },
     {
-      "id": "a7980788d8a9",
-      "topic": "geopolitics",
-      "leadId": "a7980788d8a9",
-      "storyIds": [
-        "a7980788d8a9"
-      ],
-      "publishers": [
-        "The Hindu"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T16:01:02.000Z"
-    },
-    {
-      "id": "b4e566b4bf8d",
-      "topic": "geopolitics",
-      "leadId": "b4e566b4bf8d",
-      "storyIds": [
-        "b4e566b4bf8d"
-      ],
-      "publishers": [
-        "BBC News"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:59:59.000Z"
-    },
-    {
-      "id": "4d4879ce772c",
-      "topic": "geopolitics",
-      "leadId": "4d4879ce772c",
-      "storyIds": [
-        "4d4879ce772c"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:55:16.000Z"
-    },
-    {
-      "id": "61abb99d7dfd",
-      "topic": "sports",
-      "leadId": "61abb99d7dfd",
-      "storyIds": [
-        "61abb99d7dfd"
-      ],
-      "publishers": [
-        "BBC Sport"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:53:28.000Z"
-    },
-    {
-      "id": "39f18c35d069",
-      "topic": "sports",
-      "leadId": "39f18c35d069",
-      "storyIds": [
-        "39f18c35d069"
-      ],
-      "publishers": [
-        "BBC Sport"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:53:14.000Z"
-    },
-    {
       "id": "2e7c2ea776f7",
       "topic": "technology",
       "leadId": "2e7c2ea776f7",
@@ -7966,286 +8483,6 @@
       "independentSources": 1,
       "multiSource": false,
       "latest": "2026-12-19T15:50:48.000Z"
-    },
-    {
-      "id": "b46e08571e02",
-      "topic": "geopolitics",
-      "leadId": "b46e08571e02",
-      "storyIds": [
-        "b46e08571e02"
-      ],
-      "publishers": [
-        "Al Jazeera"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:45:05.000Z"
-    },
-    {
-      "id": "1841e82d0691",
-      "topic": "geopolitics",
-      "leadId": "1841e82d0691",
-      "storyIds": [
-        "1841e82d0691"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:44:06.000Z"
-    },
-    {
-      "id": "a99ad1610dd8",
-      "topic": "geopolitics",
-      "leadId": "a99ad1610dd8",
-      "storyIds": [
-        "a99ad1610dd8"
-      ],
-      "publishers": [
-        "Deutsche Welle"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:37:00.000Z"
-    },
-    {
-      "id": "a6df67ee2f44",
-      "topic": "geopolitics",
-      "leadId": "a6df67ee2f44",
-      "storyIds": [
-        "a6df67ee2f44"
-      ],
-      "publishers": [
-        "Deutsche Welle"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:36:00.000Z"
-    },
-    {
-      "id": "5d2bd9285458",
-      "topic": "sports",
-      "leadId": "5d2bd9285458",
-      "storyIds": [
-        "5d2bd9285458"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:32:04.000Z"
-    },
-    {
-      "id": "81d006a1160e",
-      "topic": "geopolitics",
-      "leadId": "81d006a1160e",
-      "storyIds": [
-        "81d006a1160e"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:30:15.000Z"
-    },
-    {
-      "id": "6874971a9131",
-      "topic": "geopolitics",
-      "leadId": "6874971a9131",
-      "storyIds": [
-        "6874971a9131"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:19:00.000Z"
-    },
-    {
-      "id": "9adceded24e0",
-      "topic": "sports",
-      "leadId": "9adceded24e0",
-      "storyIds": [
-        "9adceded24e0"
-      ],
-      "publishers": [
-        "The Hindu"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:17:43.000Z"
-    },
-    {
-      "id": "869c3e220b67",
-      "topic": "sports",
-      "leadId": "869c3e220b67",
-      "storyIds": [
-        "869c3e220b67"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:16:35.000Z"
-    },
-    {
-      "id": "e67d0320804b",
-      "topic": "geopolitics",
-      "leadId": "e67d0320804b",
-      "storyIds": [
-        "e67d0320804b"
-      ],
-      "publishers": [
-        "Deutsche Welle"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:14:00.000Z"
-    },
-    {
-      "id": "460d9b6cc008",
-      "topic": "geopolitics",
-      "leadId": "460d9b6cc008",
-      "storyIds": [
-        "460d9b6cc008"
-      ],
-      "publishers": [
-        "Al Jazeera"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:11:18.000Z"
-    },
-    {
-      "id": "30f11e31f50d",
-      "topic": "sports",
-      "leadId": "30f11e31f50d",
-      "storyIds": [
-        "30f11e31f50d"
-      ],
-      "publishers": [
-        "The Hindu"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:10:06.000Z"
-    },
-    {
-      "id": "07293b8b2952",
-      "topic": "sports",
-      "leadId": "07293b8b2952",
-      "storyIds": [
-        "07293b8b2952"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:04:50.000Z"
-    },
-    {
-      "id": "29be072d56ff",
-      "topic": "geopolitics",
-      "leadId": "29be072d56ff",
-      "storyIds": [
-        "29be072d56ff"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:00:40.000Z"
-    },
-    {
-      "id": "5a5a3eb1d5ce",
-      "topic": "geopolitics",
-      "leadId": "5a5a3eb1d5ce",
-      "storyIds": [
-        "5a5a3eb1d5ce"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T15:00:39.000Z"
-    },
-    {
-      "id": "33b58c936253",
-      "topic": "geopolitics",
-      "leadId": "33b58c936253",
-      "storyIds": [
-        "33b58c936253"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T14:48:23.000Z"
-    },
-    {
-      "id": "2248ab7d75e1",
-      "topic": "sports",
-      "leadId": "2248ab7d75e1",
-      "storyIds": [
-        "2248ab7d75e1"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T14:41:49.000Z"
-    },
-    {
-      "id": "86ae7caa7a4c",
-      "topic": "sports",
-      "leadId": "86ae7caa7a4c",
-      "storyIds": [
-        "86ae7caa7a4c"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T14:37:51.000Z"
-    },
-    {
-      "id": "e9e31991341e",
-      "topic": "sports",
-      "leadId": "e9e31991341e",
-      "storyIds": [
-        "e9e31991341e"
-      ],
-      "publishers": [
-        "The Hindu"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T14:35:07.000Z"
-    },
-    {
-      "id": "264ebf222d03",
-      "topic": "geopolitics",
-      "leadId": "264ebf222d03",
-      "storyIds": [
-        "264ebf222d03"
-      ],
-      "publishers": [
-        "The Hindu"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T14:34:32.000Z"
     },
     {
       "id": "953a5bab62ec",
@@ -8276,20 +8513,6 @@
       "latest": "2026-12-19T14:18:25.000Z"
     },
     {
-      "id": "68ff76a8fcbc",
-      "topic": "sports",
-      "leadId": "68ff76a8fcbc",
-      "storyIds": [
-        "68ff76a8fcbc"
-      ],
-      "publishers": [
-        "The Hindu"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T14:14:01.000Z"
-    },
-    {
       "id": "68fe0de9350d",
       "topic": "finance",
       "leadId": "68fe0de9350d",
@@ -8304,34 +8527,6 @@
       "latest": "2026-12-19T14:05:15.000Z"
     },
     {
-      "id": "dc28a99741a9",
-      "topic": "geopolitics",
-      "leadId": "dc28a99741a9",
-      "storyIds": [
-        "dc28a99741a9"
-      ],
-      "publishers": [
-        "The Hindu"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T14:04:35.000Z"
-    },
-    {
-      "id": "73b0e71478ad",
-      "topic": "geopolitics",
-      "leadId": "73b0e71478ad",
-      "storyIds": [
-        "73b0e71478ad"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T14:00:39.000Z"
-    },
-    {
       "id": "e63e72b3b61e",
       "topic": "technology",
       "leadId": "e63e72b3b61e",
@@ -8344,20 +8539,6 @@
       "independentSources": 1,
       "multiSource": false,
       "latest": "2026-12-19T14:00:39.000Z"
-    },
-    {
-      "id": "01d914ea0f81",
-      "topic": "geopolitics",
-      "leadId": "01d914ea0f81",
-      "storyIds": [
-        "01d914ea0f81"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T14:00:38.000Z"
     },
     {
       "id": "eec795efd12e",
@@ -8388,20 +8569,6 @@
       "latest": "2026-12-19T13:45:40.000Z"
     },
     {
-      "id": "d021ed24822f",
-      "topic": "sports",
-      "leadId": "d021ed24822f",
-      "storyIds": [
-        "d021ed24822f"
-      ],
-      "publishers": [
-        "The Hindu"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T13:42:33.000Z"
-    },
-    {
       "id": "efbb0bbb2163",
       "topic": "technology",
       "leadId": "efbb0bbb2163",
@@ -8414,104 +8581,6 @@
       "independentSources": 1,
       "multiSource": false,
       "latest": "2026-12-19T13:39:44.000Z"
-    },
-    {
-      "id": "b9f1b5e9718b",
-      "topic": "geopolitics",
-      "leadId": "b9f1b5e9718b",
-      "storyIds": [
-        "b9f1b5e9718b"
-      ],
-      "publishers": [
-        "Al Jazeera"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T13:33:31.000Z"
-    },
-    {
-      "id": "837bace9fad0",
-      "topic": "geopolitics",
-      "leadId": "837bace9fad0",
-      "storyIds": [
-        "837bace9fad0"
-      ],
-      "publishers": [
-        "The Hindu"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T13:33:00.000Z"
-    },
-    {
-      "id": "4c6bf3786201",
-      "topic": "sports",
-      "leadId": "4c6bf3786201",
-      "storyIds": [
-        "4c6bf3786201"
-      ],
-      "publishers": [
-        "BBC Sport"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T13:30:33.000Z"
-    },
-    {
-      "id": "f28c55f68b30",
-      "topic": "geopolitics",
-      "leadId": "f28c55f68b30",
-      "storyIds": [
-        "f28c55f68b30"
-      ],
-      "publishers": [
-        "Al Jazeera"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T13:29:43.000Z"
-    },
-    {
-      "id": "e904b3a52cbe",
-      "topic": "geopolitics",
-      "leadId": "e904b3a52cbe",
-      "storyIds": [
-        "e904b3a52cbe"
-      ],
-      "publishers": [
-        "Al Jazeera"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T13:21:25.000Z"
-    },
-    {
-      "id": "4eea6b67de16",
-      "topic": "geopolitics",
-      "leadId": "4eea6b67de16",
-      "storyIds": [
-        "4eea6b67de16"
-      ],
-      "publishers": [
-        "BBC News"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T13:01:23.000Z"
-    },
-    {
-      "id": "60da2a91fc1e",
-      "topic": "geopolitics",
-      "leadId": "60da2a91fc1e",
-      "storyIds": [
-        "60da2a91fc1e"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T13:00:36.000Z"
     },
     {
       "id": "26a36376d9d7",
@@ -8542,20 +8611,6 @@
       "latest": "2026-12-19T12:46:43.000Z"
     },
     {
-      "id": "50d00eca1166",
-      "topic": "entertainment",
-      "leadId": "50d00eca1166",
-      "storyIds": [
-        "50d00eca1166"
-      ],
-      "publishers": [
-        "BBC News"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T12:37:58.000Z"
-    },
-    {
       "id": "b6d0ea437caf",
       "topic": "economics",
       "leadId": "b6d0ea437caf",
@@ -8582,20 +8637,6 @@
       "independentSources": 1,
       "multiSource": false,
       "latest": "2026-12-19T12:37:28.000Z"
-    },
-    {
-      "id": "c29fd35a7a4a",
-      "topic": "geopolitics",
-      "leadId": "c29fd35a7a4a",
-      "storyIds": [
-        "c29fd35a7a4a"
-      ],
-      "publishers": [
-        "Al Jazeera"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T12:35:33.000Z"
     },
     {
       "id": "5cf82f2d8c9c",
@@ -8736,20 +8777,6 @@
       "independentSources": 1,
       "multiSource": false,
       "latest": "2026-12-19T09:00:32.000Z"
-    },
-    {
-      "id": "de97b1334925",
-      "topic": "technology",
-      "leadId": "de97b1334925",
-      "storyIds": [
-        "de97b1334925"
-      ],
-      "publishers": [
-        "The Hindu"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-19T07:42:22.000Z"
     },
     {
       "id": "621f90074c5a",
@@ -10055,21 +10082,17 @@
       "latest": "2026-12-18T09:00:02.000Z"
     },
     {
-      "id": "ed078a1cffb0",
+      "id": "d33ce85450e6",
       "topic": "technology",
-      "leadId": "ed078a1cffb0",
+      "leadId": "d33ce85450e6",
       "storyIds": [
-        "ed078a1cffb0",
-        "ebaa8b10f334",
-        "1a98ccc330b1",
         "d33ce85450e6"
       ],
       "publishers": [
-        "NPR",
         "The Hindu"
       ],
-      "independentSources": 2,
-      "multiSource": true,
+      "independentSources": 1,
+      "multiSource": false,
       "latest": "2026-12-18T08:25:12.000Z"
     },
     {
@@ -10183,6 +10206,20 @@
       "independentSources": 1,
       "multiSource": false,
       "latest": "2026-12-18T07:00:03.000Z"
+    },
+    {
+      "id": "1a98ccc330b1",
+      "topic": "technology",
+      "leadId": "1a98ccc330b1",
+      "storyIds": [
+        "1a98ccc330b1"
+      ],
+      "publishers": [
+        "The Hindu"
+      ],
+      "independentSources": 1,
+      "multiSource": false,
+      "latest": "2026-12-18T06:59:28.000Z"
     },
     {
       "id": "146177c89c4f",
@@ -10654,20 +10691,6 @@
       "latest": "2026-12-18T00:01:55.000Z"
     },
     {
-      "id": "e223a2c59c34",
-      "topic": "technology",
-      "leadId": "e223a2c59c34",
-      "storyIds": [
-        "e223a2c59c34"
-      ],
-      "publishers": [
-        "BBC News"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-17T23:22:33.000Z"
-    },
-    {
       "id": "2330afbf26d6",
       "topic": "economics",
       "leadId": "2330afbf26d6",
@@ -10680,20 +10703,6 @@
       "independentSources": 1,
       "multiSource": false,
       "latest": "2026-12-17T23:08:01.000Z"
-    },
-    {
-      "id": "d1b98bc9dd4c",
-      "topic": "technology",
-      "leadId": "d1b98bc9dd4c",
-      "storyIds": [
-        "d1b98bc9dd4c"
-      ],
-      "publishers": [
-        "NPR"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-17T22:31:50.000Z"
     },
     {
       "id": "b25508c93ebf",
@@ -11003,20 +11012,6 @@
       "independentSources": 1,
       "multiSource": false,
       "latest": "2026-12-17T14:44:58.000Z"
-    },
-    {
-      "id": "595214a57771",
-      "topic": "economics",
-      "leadId": "595214a57771",
-      "storyIds": [
-        "595214a57771"
-      ],
-      "publishers": [
-        "The Hindu"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-17T14:33:28.000Z"
     },
     {
       "id": "ad1c3c418fe4",
@@ -12988,20 +12983,6 @@
       "independentSources": 1,
       "multiSource": false,
       "latest": "2026-12-13T14:00:07.000Z"
-    },
-    {
-      "id": "72af7fd53e83",
-      "topic": "entertainment",
-      "leadId": "72af7fd53e83",
-      "storyIds": [
-        "72af7fd53e83"
-      ],
-      "publishers": [
-        "BBC News"
-      ],
-      "independentSources": 1,
-      "multiSource": false,
-      "latest": "2026-12-13T11:29:59.000Z"
     },
     {
       "id": "2c933dbea734",
